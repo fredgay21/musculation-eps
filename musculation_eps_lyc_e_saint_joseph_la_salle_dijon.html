@@ -1,0 +1,2829 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>EPS Musculation · Saint Joseph - La Salle Dijon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            navy: {
+              950: '#0a1628',
+              900: '#0f2342',
+              800: '#16325c',
+              700: '#1e4278',
+            },
+            skySport: '#0284c7',
+            orangeSport: '#f97316',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      background-color: #f1f5f9;
+      color: #0f172a;
+    }
+    /* Masquer les barres de défilement horizontales sur les filtres tout en gardant le scroll tactile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+    /* Animation douce d'ouverture modale */
+    @keyframes slideUp {
+      from { transform: translateY(24px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+    .animate-slide-up {
+      animation: slideUp 0.22s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="pb-24 md:pb-10 md:pt-20 select-none sm:select-auto">
+
+  <!-- EN-TÊTE INSTITUTIONNEL FIXE -->
+  <header class="bg-navy-900 text-white shadow-md sticky top-0 md:fixed md:top-0 md:left-0 md:right-0 z-30 border-b border-navy-700">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-3">
+        <!-- Étoile stylisée La Salle -->
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-400 to-navy-700 flex items-center justify-center shadow-inner shrink-0 border border-sky-300/30">
+          <svg viewBox="0 0 24 24" class="w-5 h-5 text-white fill-current">
+            <path d="M12 2l2.9 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l7.1-1.01L12 2z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-300">EPS · LYCÉE · 1ère & Terminale</span>
+            <span class="text-[10px] px-1.5 py-0.5 rounded bg-orange-500 text-white font-extrabold">GUIDE MUSCU</span>
+          </div>
+          <h1 class="text-sm sm:text-base font-extrabold leading-tight tracking-tight">Saint Joseph - La Salle Dijon</h1>
+        </div>
+      </div>
+
+      <!-- Navigation Desktop (3 onglets uniquement) -->
+      <nav class="hidden md:flex items-center gap-1.5 bg-navy-950/60 p-1 rounded-xl border border-navy-700" id="desktop-nav">
+        <button data-tab="bloc1" class="nav-btn px-3.5 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5">
+          <span>Bloc 1 · Gainage</span>
+        </button>
+        <button data-tab="bloc2" class="nav-btn px-3.5 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5">
+          <span>Bloc 2 · HIIT</span>
+        </button>
+        <button data-tab="bloc3" class="nav-btn px-3.5 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5">
+          <span>Bloc 3 · Répertoire (59)</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENU PRINCIPAL -->
+  <main class="max-w-5xl mx-auto px-3 sm:px-5 pt-4 space-y-5">
+
+    <!-- ===================================================================== -->
+    <!-- VUE 1 : BLOC 1 · GAINAGE PERFORMANCE                                  -->
+    <!-- ===================================================================== -->
+    <section id="view-bloc1" class="tab-view space-y-4">
+      <!-- En-tête Bloc 1 -->
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        <div class="bg-navy-900 text-white px-4 py-3.5 flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-sky-300">Musculation · 1ère & Terminale</span>
+            <h2 class="text-xl font-black tracking-tight">Bloc 1 · Gainage performance</h2>
+          </div>
+          <span class="px-2.5 py-1 rounded-lg bg-sky-500/20 border border-sky-400/40 text-sky-200 text-xs font-extrabold">20 MIN</span>
+        </div>
+
+        <div class="p-4 space-y-4">
+          <!-- Organisation 4 tuiles -->
+          <div>
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">Organisation du circuit</h3>
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+              <div class="bg-slate-900 text-white rounded-xl p-3">
+                <div class="text-xl font-black text-sky-400">20 min</div>
+                <div class="text-xs text-slate-300 font-medium">Durée totale</div>
+              </div>
+              <div class="bg-slate-900 text-white rounded-xl p-3">
+                <div class="text-xl font-black text-sky-400">5</div>
+                <div class="text-xs text-slate-300 font-medium">Ateliers enchaînés</div>
+              </div>
+              <div class="bg-slate-900 text-white rounded-xl p-3">
+                <div class="text-xl font-black text-orange-400">2 tours</div>
+                <div class="text-xs text-slate-300 font-medium">Circuit complet</div>
+              </div>
+              <div class="bg-slate-900 text-white rounded-xl p-3">
+                <div class="text-xl font-black text-orange-400">2 min</div>
+                <div class="text-xs text-slate-300 font-medium">Récup. entre tours</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Intensité au choix (référentiel papier) -->
+          <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-navy-900">Intensité au choix · travail / récup.</span>
+              <span class="text-[11px] font-semibold text-slate-600 italic">Même intensité conservée sur l'ensemble du circuit</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div class="p-3 rounded-xl bg-white border-2 border-emerald-200 flex items-center justify-between">
+                <div>
+                  <div class="text-base font-black text-navy-900">30 s / 30 s</div>
+                  <div class="text-xs font-bold text-emerald-700">Intensité modérée</div>
+                </div>
+                <span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-extrabold">Niv. 1</span>
+              </div>
+              <div class="p-3 rounded-xl bg-white border-2 border-orange-200 flex items-center justify-between">
+                <div>
+                  <div class="text-base font-black text-navy-900">40 s / 20 s</div>
+                  <div class="text-xs font-bold text-orange-700">Intensité soutenue</div>
+                </div>
+                <span class="px-2 py-0.5 rounded-md bg-orange-100 text-orange-800 text-[11px] font-extrabold">Niv. 2</span>
+              </div>
+              <div class="p-3 rounded-xl bg-white border-2 border-rose-200 flex items-center justify-between">
+                <div>
+                  <div class="text-base font-black text-navy-900">45 s / 15 s</div>
+                  <div class="text-xs font-bold text-rose-700">Intensité intense</div>
+                </div>
+                <span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-800 text-[11px] font-extrabold">Niv. 3</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Critères de réussite -->
+          <div>
+            <h3 class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2">Critères de réussite du Bloc 1</h3>
+            <div class="flex flex-wrap gap-2">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold">✓ Corps aligné pendant toute la série</span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold">✓ Bassin stable</span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold">✓ Respiration contrôlée</span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold">✓ Aucun arrêt avant la fin</span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold">✓ Intensité respectée</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Liste des 5 ateliers détaillés -->
+      <div class="space-y-3" id="bloc1-ateliers-list"></div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- VUE 2 : BLOC 2 · HIIT                                                 -->
+    <!-- ===================================================================== -->
+    <section id="view-bloc2" class="tab-view hidden space-y-4">
+      <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+        <div class="bg-navy-900 text-white px-4 py-3.5 flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-orange-400">Haute Intensité · 3 Modules au choix</span>
+            <h2 class="text-xl font-black tracking-tight">Bloc 2 · HIIT</h2>
+          </div>
+          <span class="px-2.5 py-1 rounded-lg bg-orange-500/20 border border-orange-400/40 text-orange-200 text-xs font-extrabold">20 MIN</span>
+        </div>
+
+        <div class="p-4 space-y-4">
+          <!-- Organisation -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+            <div class="bg-slate-900 text-white rounded-xl p-3">
+              <div class="text-xl font-black text-orange-400">20 min</div>
+              <div class="text-xs text-slate-300 font-medium">Durée totale</div>
+            </div>
+            <div class="bg-slate-900 text-white rounded-xl p-3">
+              <div class="text-xl font-black text-orange-400">3 modules</div>
+              <div class="text-xs text-slate-300 font-medium">Identiques ou au choix</div>
+            </div>
+            <div class="bg-slate-900 text-white rounded-xl p-3">
+              <div class="text-xl font-black text-sky-400">4 ex.</div>
+              <div class="text-xs text-slate-300 font-medium">Par module</div>
+            </div>
+            <div class="bg-slate-900 text-white rounded-xl p-3">
+              <div class="text-xl font-black text-sky-400">2 min</div>
+              <div class="text-xs text-slate-300 font-medium">Récup. entre modules</div>
+            </div>
+          </div>
+
+          <!-- Intensité au choix (référentiel papier) -->
+          <div class="bg-slate-50 rounded-xl p-3.5 border border-slate-200">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <span class="text-xs font-extrabold uppercase tracking-wider text-navy-900">Intensité au choix · travail / récup.</span>
+              <span class="text-[11px] font-semibold text-slate-600 italic">Intensité conservée sur les 3 modules · Possibilité de refaire le même module ou d'en changer</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div class="p-3 rounded-xl bg-white border-2 border-emerald-200 flex items-center justify-between">
+                <div>
+                  <div class="text-base font-black text-navy-900">30 s / 30 s</div>
+                  <div class="text-xs font-bold text-emerald-700">Intensité modérée</div>
+                </div>
+                <span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[11px] font-extrabold">Niv. 1</span>
+              </div>
+              <div class="p-3 rounded-xl bg-white border-2 border-orange-200 flex items-center justify-between">
+                <div>
+                  <div class="text-base font-black text-navy-900">40 s / 20 s</div>
+                  <div class="text-xs font-bold text-orange-700">Intensité soutenue</div>
+                </div>
+                <span class="px-2 py-0.5 rounded-md bg-orange-100 text-orange-800 text-[11px] font-extrabold">Niv. 2</span>
+              </div>
+              <div class="p-3 rounded-xl bg-white border-2 border-rose-200 flex items-center justify-between">
+                <div>
+                  <div class="text-base font-black text-navy-900">45 s / 15 s</div>
+                  <div class="text-xs font-bold text-rose-700">Intensité intense</div>
+                </div>
+                <span class="px-2 py-0.5 rounded-md bg-rose-100 text-rose-800 text-[11px] font-extrabold">Niv. 3</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Critères de réussite -->
+          <div class="flex flex-wrap gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold">✓ Respect de l'intensité choisie</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold">✓ Respect des temps de récupération</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold">✓ Qualité d'exécution maintenue</span>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900 text-xs font-bold">✓ Engagement maximal sur les 3 modules</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sélecteur des 5 Modules A, B, C, D, E (+ Tous) -->
+      <div class="bg-white rounded-2xl p-3 shadow-sm border border-slate-200">
+        <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500 mb-2 px-1">Sélectionner un module à consulter :</div>
+        <div class="grid grid-cols-2 sm:grid-cols-6 gap-2" id="hiit-module-tabs"></div>
+      </div>
+
+      <!-- Contenu du module sélectionné -->
+      <div id="hiit-module-content" class="space-y-3"></div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- VUE 3 : BLOC 3 · RÉPERTOIRE COMPLET (59 EXERCICES)                    -->
+    <!-- ===================================================================== -->
+    <section id="view-bloc3" class="tab-view hidden space-y-4">
+      <!-- Rappel dépliable du cadre Bloc 3 -->
+      <details class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden group">
+        <summary class="bg-navy-900 text-white px-4 py-3.5 cursor-pointer flex items-center justify-between list-none">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-widest text-sky-300">Règles et paramètres du Bloc 3 · Cahier d'entraînement</span>
+            <h2 class="text-base sm:text-lg font-black">Bloc 3 · Projet personnel (Voir les contraintes)</h2>
+          </div>
+          <span class="w-8 h-8 rounded-xl bg-white/10 flex items-center justify-center text-sm font-bold group-open:rotate-180 transition-transform">▼</span>
+        </summary>
+        <div class="p-4 space-y-4 bg-slate-50 border-t border-slate-200">
+          <!-- Organisation -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+            <div class="bg-navy-900 text-white p-2.5 rounded-xl">
+              <div class="text-lg font-black text-sky-400">20 min</div>
+              <div class="text-[11px] text-slate-300">Durée du bloc</div>
+            </div>
+            <div class="bg-navy-900 text-white p-2.5 rounded-xl">
+              <div class="text-lg font-black text-sky-400">Min. 5 ex.</div>
+              <div class="text-[11px] text-slate-300">Dans le programme</div>
+            </div>
+            <div class="bg-navy-900 text-white p-2.5 rounded-xl">
+              <div class="text-lg font-black text-orange-400">4 à 5 séries</div>
+              <div class="text-[11px] text-slate-300">Par exercice</div>
+            </div>
+            <div class="bg-navy-900 text-white p-2.5 rounded-xl">
+              <div class="text-lg font-black text-orange-400">3 thèmes</div>
+              <div class="text-[11px] text-slate-300">Au choix</div>
+            </div>
+          </div>
+
+          <!-- Tableau des thèmes -->
+          <div class="overflow-x-auto rounded-xl border border-slate-200 bg-white">
+            <table class="w-full text-left text-xs">
+              <thead class="bg-navy-800 text-white">
+                <tr>
+                  <th class="p-2.5 font-extrabold">Thème</th>
+                  <th class="p-2.5 font-extrabold">Avec charge (par série)</th>
+                  <th class="p-2.5 font-extrabold">Sans charge (cumul total)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-200 font-semibold">
+                <tr>
+                  <td class="p-2.5 font-black text-navy-900">🏆 Sport</td>
+                  <td class="p-2.5 text-orange-600 font-extrabold">6 ou 8 rép.</td>
+                  <td class="p-2.5">200 rép.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-black text-navy-900">💪 Esthétique</td>
+                  <td class="p-2.5 text-sky-600 font-extrabold">10 ou 12 rép.</td>
+                  <td class="p-2.5">150 rép.</td>
+                </tr>
+                <tr>
+                  <td class="p-2.5 font-black text-navy-900">🌿 Santé / Bien-être</td>
+                  <td class="p-2.5 text-emerald-600 font-extrabold">15 ou 20 rép.</td>
+                  <td class="p-2.5">100 rép.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Contraintes obligatoires -->
+          <div>
+            <div class="text-xs font-extrabold uppercase text-slate-600 mb-1.5">Contraintes de construction du programme (au minimum) :</div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-1.5 text-xs font-bold text-navy-900">
+              <div class="bg-white p-2 rounded-lg border border-slate-200">✓ 1 exercice du haut du corps</div>
+              <div class="bg-white p-2 rounded-lg border border-slate-200">✓ 1 exercice du bas du corps</div>
+              <div class="bg-white p-2 rounded-lg border border-slate-200">✓ 1 exercice au poids du corps</div>
+              <div class="bg-white p-2 rounded-lg border border-slate-200">✓ 1 exercice sur charges non guidées</div>
+            </div>
+          </div>
+
+          <!-- Critères de réussite Bloc 3 -->
+          <div>
+            <div class="text-xs font-extrabold uppercase text-slate-600 mb-1.5">Critères de réussite du Bloc 3 :</div>
+            <div class="flex flex-wrap gap-1.5 text-[11px] font-bold">
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900">✓ Respect du thème choisi</span>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900">✓ Respect des contraintes du programme</span>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900">✓ Réalisation des 4 à 5 séries prévues</span>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900">✓ Choix cohérent des charges et répétitions</span>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900">✓ Maîtrise technique des exercices</span>
+              <span class="px-2.5 py-1 rounded-lg bg-emerald-50 border border-emerald-200 text-emerald-900">✓ Travail en autonomie et en sécurité</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Barre de recherche et filtres -->
+      <div class="bg-white rounded-2xl p-3.5 shadow-sm border border-slate-200 space-y-3">
+        <!-- Recherche -->
+        <div class="relative">
+          <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="search-input" type="search" placeholder="Rechercher un exercice, un muscle (ex: poulie, squat, haltère...)" class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-slate-100 border border-slate-200 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-sky-500 focus:bg-white transition" />
+        </div>
+
+        <!-- Filtre 1 : Zones musculaires -->
+        <div>
+          <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-1.5">1. Zone musculaire</div>
+          <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1" id="filter-zones"></div>
+        </div>
+
+        <!-- Filtre 2 : Type de matériel -->
+        <div>
+          <div class="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mb-1.5">2. Modalité / Matériel</div>
+          <div class="flex gap-1.5 overflow-x-auto no-scrollbar pb-1" id="filter-equipments"></div>
+        </div>
+
+        <div class="flex items-center justify-between pt-1 border-t border-slate-100 text-xs">
+          <span class="font-bold text-slate-600"><span id="exercises-count" class="text-navy-900 font-black">59</span> exercices affichés</span>
+          <button onclick="resetFilters()" class="text-sky-600 font-bold hover:underline">Réinitialiser les filtres</button>
+        </div>
+      </div>
+
+      <!-- Grille des exercices -->
+      <div id="exercises-grid" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+    </section>
+
+    <!-- BANDEAU SÉCURITÉ LYCÉE & SOURCES PÉDAGOGIQUES -->
+    <footer class="bg-white rounded-2xl p-4 border border-slate-200 shadow-xs space-y-2 text-xs text-slate-600">
+      <div class="flex items-start gap-2.5 text-navy-900 font-bold">
+        <span class="text-orange-500 text-base leading-none">⚠️</span>
+        <p>Sécurité en salle de musculation : vérifie systématiquement les goupilles des machines, les stop-disques (colliers) sur les barres, l'attache des sangles et la présence d'un pareur au développé couché avant chaque série.</p>
+      </div>
+      <div class="pt-2 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+        <span>Équipe EPS · Lycée Saint Joseph - La Salle Dijon</span>
+        <span>Supports & repères biomécaniques : Docteur Fitness & Litobox</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- BARRE DE NAVIGATION MOBILE FIXE EN BAS (3 ONGLETS ACCESSIBLES AU POUCE) -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 shadow-[0_-4px_12px_rgba(0,0,0,0.06)] z-30 px-2 py-1.5">
+    <div class="grid grid-cols-3 gap-1.5">
+      <button data-tab="bloc1" class="nav-btn-mobile flex flex-col items-center justify-center py-2 rounded-xl text-[11px] font-extrabold transition">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M4 15h16M6 15v3M18 15v3M7 11h10l2 4H5l2-4z"/></svg>
+        <span>Bloc 1 · Gainage</span>
+      </button>
+      <button data-tab="bloc2" class="nav-btn-mobile flex flex-col items-center justify-center py-2 rounded-xl text-[11px] font-extrabold transition">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+        <span>Bloc 2 · HIIT</span>
+      </button>
+      <button data-tab="bloc3" class="nav-btn-mobile flex flex-col items-center justify-center py-2 rounded-xl text-[11px] font-extrabold transition">
+        <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>
+        <span>Bloc 3 · Répertoire</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MODALE FICHE TECHNIQUE DÉTAILLÉE (STYLE FICHES EPS) -->
+  <div id="exercise-modal" class="fixed inset-0 z-50 hidden bg-slate-950/75 backdrop-blur-xs flex items-end sm:items-center justify-center p-0 sm:p-4" onclick="closeModalOnBackdrop(event)">
+    <div class="bg-white w-full sm:max-w-xl max-h-[92vh] rounded-t-3xl sm:rounded-3xl shadow-2xl overflow-hidden flex flex-col animate-slide-up">
+      <!-- Header Modale -->
+      <div class="bg-navy-900 text-white px-4 py-3.5 flex items-start justify-between gap-3 shrink-0">
+        <div>
+          <div class="flex flex-wrap items-center gap-1.5 mb-1" id="modal-badges"></div>
+          <h3 id="modal-title" class="text-lg sm:text-xl font-black leading-tight">Nom de l'exercice</h3>
+          <p id="modal-subtitle" class="text-xs text-sky-300 font-medium mt-0.5">Sous-titre objectif</p>
+        </div>
+        <button onclick="closeExerciseModal()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-black text-lg shrink-0">✕</button>
+      </div>
+
+      <!-- Corps défilant -->
+      <div class="p-4 sm:p-5 overflow-y-auto space-y-4">
+        <!-- Schéma vectoriel SVG agrandi -->
+        <div class="bg-slate-50 rounded-2xl border border-slate-200 p-3 flex flex-col items-center justify-center">
+          <div id="modal-svg-container" class="w-full max-w-[280px] h-40 flex items-center justify-center"></div>
+          <span class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mt-1">Schéma technique · Direction de l'effort en orange</span>
+        </div>
+
+        <!-- Alerte Sécurité Lycée -->
+        <div class="bg-amber-50 border-l-4 border-orange-500 rounded-r-xl p-3">
+          <div class="text-[11px] font-black uppercase tracking-wider text-orange-700 mb-0.5">⚠️ Sécurité & Repère clé lycée</div>
+          <p id="modal-safety" class="text-xs sm:text-sm font-bold text-slate-800"></p>
+        </div>
+
+        <!-- COMMENT FAIRE (5 étapes) -->
+        <div>
+          <h4 class="text-xs font-black uppercase tracking-wider text-navy-900 bg-slate-100 px-3 py-1.5 rounded-lg mb-2.5">Comment faire (5 étapes)</h4>
+          <ol id="modal-steps" class="space-y-2 text-xs sm:text-sm text-slate-700"></ol>
+        </div>
+
+        <!-- CRITÈRES DE RÉALISATION -->
+        <div>
+          <h4 class="text-xs font-black uppercase tracking-wider text-emerald-900 bg-emerald-50 border border-emerald-200 px-3 py-1.5 rounded-lg mb-2.5">Critères de réalisation</h4>
+          <ul id="modal-criteria" class="space-y-1.5 text-xs sm:text-sm font-semibold text-slate-800"></ul>
+        </div>
+      </div>
+
+      <!-- Footer action -->
+      <div class="p-3.5 bg-slate-50 border-t border-slate-200 flex gap-2 shrink-0" id="modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- SCRIPT PRINCIPAL DE L'APPLICATION -->
+  <script>
+    /**
+     * ============================================================================
+     * 1. GÉNÉRATEUR DE PICTOGRAMMES TECHNIQUES SVG (STYLE BLEU MARINE / CIEL / ORANGE)
+     * ============================================================================
+     */
+    function getExerciseSVG(type) {
+      const baseHead = (cx, cy) => `<circle cx="${cx}" cy="${cy}" r="11" fill="#0284c7"/><path d="M${cx-9} ${cy-5} Q${cx} ${cy-13} ${cx+9} ${cy-5} Z" fill="#0f2342"/>`;
+      const floor = `<line x1="15" y1="125" x2="225" y2="125" stroke="#cbd5e1" stroke-width="3" stroke-linecap="round"/>`;
+      const arrow = (d) => `<path d="${d}" fill="none" stroke="#f97316" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`;
+      const arrowHead = (x, y, rot) => `<polygon points="0,-6 10,0 0,6" fill="#f97316" transform="translate(${x},${y}) rotate(${rot})"/>`;
+      const pulleyTower = (x) => `
+        <rect x="${x}" y="15" width="6" height="110" rx="2" fill="#334155"/>
+        <rect x="${x-12}" y="15" width="30" height="5" rx="2" fill="#334155"/>
+        <rect x="${x-15}" y="120" width="36" height="5" rx="2" fill="#334155"/>
+        <rect x="${x-8}" y="82" width="22" height="34" rx="2" fill="#475569"/>
+        <line x1="${x-8}" y1="90" x2="${x+14}" y2="90" stroke="#94a3b8" stroke-width="1.5"/>
+        <line x1="${x-8}" y1="98" x2="${x+14}" y2="98" stroke="#94a3b8" stroke-width="1.5"/>
+        <line x1="${x-8}" y1="106" x2="${x+14}" y2="106" stroke="#94a3b8" stroke-width="1.5"/>
+      `;
+
+      const templates = {
+        'pulley-lat-raise': `${floor}${pulleyTower(45)}
+          <circle cx="48" cy="112" r="4" fill="#0f2342"/>
+          <line x1="48" y1="112" x2="178" y2="55" stroke="#94a3b8" stroke-width="2"/>
+          ${baseHead(125, 32)}
+          <rect x="113" y="45" width="24" height="42" rx="8" fill="#0f2342"/>
+          <rect x="113" y="85" width="10" height="38" rx="4" fill="#0284c7"/>
+          <rect x="127" y="85" width="10" height="38" rx="4" fill="#0284c7"/>
+          <line x1="113" y1="52" x2="102" y2="78" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <line x1="137" y1="52" x2="178" y2="55" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          ${arrow("M170,88 Q178,72 178,60")}${arrowHead(178, 58, -90)}`,
+
+        'pulley-rear-delt': `${floor}${pulleyTower(45)}
+          <circle cx="48" cy="60" r="4" fill="#0f2342"/>
+          <line x1="48" y1="60" x2="165" y2="55" stroke="#94a3b8" stroke-width="2"/>
+          ${baseHead(138, 36)}
+          <path d="M122 82 L134 48 L144 52 L132 85 Z" fill="#0f2342"/>
+          <rect x="118" y="82" width="10" height="40" rx="4" fill="#0284c7"/>
+          <rect x="130" y="82" width="10" height="40" rx="4" fill="#0284c7"/>
+          <line x1="136" y1="52" x2="172" y2="54" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          ${arrow("M122,66 L166,56")}${arrowHead(168, 55, -12)}`,
+
+        'db-shoulder-press': `${floor}
+          ${baseHead(120, 38)}
+          <rect x="106" y="50" width="28" height="40" rx="8" fill="#0f2342"/>
+          <rect x="107" y="88" width="11" height="35" rx="4" fill="#0284c7"/>
+          <rect x="122" y="88" width="11" height="35" rx="4" fill="#0284c7"/>
+          <path d="M106 56 L92 56 L92 26" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M134 56 L148 56 L148 26" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="82" y="20" width="20" height="8" rx="2" fill="#0f2342"/>
+          <rect x="138" y="20" width="20" height="8" rx="2" fill="#0f2342"/>
+          ${arrow("M74,48 L74,24")}${arrowHead(74, 22, -90)}
+          ${arrow("M166,48 L166,24")}${arrowHead(166, 22, -90)}`,
+
+        'db-lat-raise': `${floor}
+          ${baseHead(120, 35)}
+          <rect x="106" y="48" width="28" height="42" rx="8" fill="#0f2342"/>
+          <rect x="107" y="88" width="11" height="35" rx="4" fill="#0284c7"/>
+          <rect x="122" y="88" width="11" height="35" rx="4" fill="#0284c7"/>
+          <line x1="106" y1="54" x2="66" y2="56" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <line x1="134" y1="54" x2="174" y2="56" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <rect x="58" y="48" width="8" height="16" rx="2" fill="#0f2342"/>
+          <rect x="174" y="48" width="8" height="16" rx="2" fill="#0f2342"/>
+          ${arrow("M72,86 Q64,72 64,62")}${arrowHead(64, 60, -90)}
+          ${arrow("M168,86 Q176,72 176,62")}${arrowHead(176, 60, -90)}`,
+
+        'db-rear-delt': `${floor}
+          ${baseHead(152, 52)}
+          <path d="M98 76 L138 56 L144 68 L104 88 Z" fill="#0f2342"/>
+          <rect x="96" y="82" width="11" height="41" rx="4" fill="#0284c7"/>
+          <line x1="136" y1="62" x2="122" y2="30" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <rect x="114" y="22" width="16" height="8" rx="2" fill="#0f2342"/>
+          ${arrow("M138,85 L125,36")}${arrowHead(124, 34, -105)}`,
+
+        'pike-pushup': `${floor}
+          ${baseHead(158, 96)}
+          <path d="M68 122 L98 52 L110 56 L78 123 Z" fill="#0284c7"/>
+          <path d="M98 52 L148 86 L140 96 L92 62 Z" fill="#0f2342"/>
+          <line x1="144" y1="90" x2="144" y2="122" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          ${arrow("M166,76 L166,104")}${arrowHead(166, 106, 90)}`,
+
+        'plank-shoulder-tap': `${floor}
+          <!-- Élève gauche -->
+          ${baseHead(96, 76)}
+          <path d="M22 116 L84 78 L88 89 L26 122 Z" fill="#0f2342"/>
+          <line x1="80" y1="86" x2="80" y2="122" stroke="#0284c7" stroke-width="6.5" stroke-linecap="round"/>
+          <path d="M84 86 L118 94" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <!-- Élève droite (face à face) -->
+          ${baseHead(144, 76)}
+          <path d="M218 116 L156 78 L152 89 L214 122 Z" fill="#0f2342"/>
+          <line x1="160" y1="86" x2="160" y2="122" stroke="#0284c7" stroke-width="6.5" stroke-linecap="round"/>
+          <path d="M156 86 L122 94" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <!-- Tape centrale -->
+          <circle cx="120" cy="94" r="5" fill="#f97316"/>
+          ${arrow("M106,108 Q112,96 118,95")}
+          ${arrow("M134,108 Q128,96 122,95")}`,
+
+        'pulley-triceps': `${floor}${pulleyTower(180)}
+          <circle cx="177" cy="24" r="4" fill="#0f2342"/>
+          <line x1="177" y1="24" x2="136" y2="82" stroke="#94a3b8" stroke-width="2"/>
+          ${baseHead(105, 34)}
+          <rect x="95" y="47" width="22" height="42" rx="8" fill="#0f2342"/>
+          <rect x="98" y="87" width="12" height="36" rx="4" fill="#0284c7"/>
+          <path d="M106 54 L112 74 L136 84" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          ${arrow("M124,62 L136,80")}${arrowHead(137, 82, 55)}`,
+
+        'db-curl': `${floor}
+          ${baseHead(120, 34)}
+          <rect x="106" y="47" width="28" height="42" rx="8" fill="#0f2342"/>
+          <rect x="107" y="87" width="11" height="36" rx="4" fill="#0284c7"/>
+          <rect x="122" y="87" width="11" height="36" rx="4" fill="#0284c7"/>
+          <line x1="104" y1="54" x2="100" y2="86" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <path d="M136 54 L138 76 L146 56" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="138" y="48" width="16" height="8" rx="2" fill="#0f2342"/>
+          ${arrow("M158,82 Q162,68 154,56")}${arrowHead(153, 54, -115)}`,
+
+        'db-overhead-triceps': `${floor}
+          ${baseHead(120, 42)}
+          <rect x="110" y="54" width="20" height="38" rx="7" fill="#0f2342"/>
+          <rect x="112" y="90" width="14" height="33" rx="4" fill="#0284c7"/>
+          <line x1="118" y1="58" x2="118" y2="22" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <rect x="108" y="14" width="20" height="8" rx="2" fill="#0f2342"/>
+          ${arrow("M140,44 L140,18")}${arrowHead(140, 16, -90)}`,
+
+        'pushup': `${floor}
+          ${baseHead(174, 86)}
+          <path d="M52 118 L156 86 L161 97 L56 123 Z" fill="#0f2342"/>
+          <line x1="152" y1="94" x2="152" y2="122" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          ${arrow("M135,76 L135,98")}${arrowHead(135, 100, 90)}`,
+
+        'pushup-knees': `${floor}
+          ${baseHead(174, 88)}
+          <path d="M72 118 L156 88 L161 99 L76 123 Z" fill="#0f2342"/>
+          <path d="M72 118 L56 104" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <line x1="152" y1="95" x2="152" y2="122" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          ${arrow("M135,78 L135,98")}${arrowHead(135, 100, 90)}`,
+
+        'pushup-incline': `${floor}
+          <rect x="148" y="84" width="44" height="39" rx="4" fill="#334155"/>
+          ${baseHead(162, 54)}
+          <path d="M56 118 L146 62 L152 72 L62 123 Z" fill="#0f2342"/>
+          <line x1="145" y1="68" x2="154" y2="84" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          ${arrow("M126,56 L136,72")}${arrowHead(137, 74, 55)}`,
+
+        'pullup': `${floor}
+          <rect x="75" y="20" width="6" height="103" fill="#334155"/>
+          <rect x="159" y="20" width="6" height="103" fill="#334155"/>
+          <rect x="70" y="20" width="100" height="6" rx="2" fill="#0f2342"/>
+          ${baseHead(120, 44)}
+          <rect x="108" y="56" width="24" height="36" rx="7" fill="#0f2342"/>
+          <rect x="109" y="90" width="10" height="26" rx="4" fill="#0284c7"/>
+          <rect x="121" y="90" width="10" height="26" rx="4" fill="#0284c7"/>
+          <path d="M108 60 L94 46 L98 25" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <path d="M132 60 L146 46 L142 25" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M120,86 L120,62")}${arrowHead(120, 60, -90)}`,
+
+        'dips': `${floor}
+          <rect x="85" y="65" width="6" height="58" fill="#334155"/>
+          <rect x="149" y="65" width="6" height="58" fill="#334155"/>
+          <rect x="75" y="65" width="90" height="5" rx="2" fill="#0f2342"/>
+          ${baseHead(122, 34)}
+          <rect x="112" y="46" width="18" height="36" rx="7" fill="#0f2342"/>
+          <path d="M114 80 L122 98 L114 112" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <path d="M118 52 L102 64 L118 66" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M142,46 L142,66")}${arrowHead(142, 68, 90)}`,
+
+        'lat-pulldown': `${floor}
+          <rect x="117" y="14" width="6" height="109" fill="#334155"/>
+          <rect x="95" y="88" width="50" height="7" rx="3" fill="#0f2342"/>
+          <rect x="86" y="34" width="68" height="5" rx="2" fill="#0f2342"/>
+          ${baseHead(120, 44)}
+          <rect x="108" y="56" width="24" height="33" rx="7" fill="#0f2342"/>
+          <rect x="96" y="92" width="10" height="30" rx="4" fill="#0284c7"/>
+          <rect x="134" y="92" width="10" height="30" rx="4" fill="#0284c7"/>
+          <path d="M108 60 L90 60 L90 38" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <path d="M132 60 L150 60 L150 38" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M74,36 L74,58")}${arrowHead(74, 60, 90)}
+          ${arrow("M166,36 L166,58")}${arrowHead(166, 60, 90)}`,
+
+        'seated-row': `${floor}${pulleyTower(182)}
+          <rect x="64" y="94" width="46" height="6" rx="2" fill="#0f2342"/>
+          <rect x="74" y="100" width="5" height="23" fill="#334155"/>
+          <rect x="98" y="100" width="5" height="23" fill="#334155"/>
+          <line x1="178" y1="74" x2="112" y2="74" stroke="#94a3b8" stroke-width="2"/>
+          ${baseHead(82, 42)}
+          <rect x="74" y="54" width="18" height="38" rx="7" fill="#0f2342"/>
+          <line x1="88" y1="88" x2="152" y2="96" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <path d="M84 60 L72 74 L110 74" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M124,62 L98,62")}${arrowHead(96, 62, 180)}`,
+
+        'db-row': `${floor}
+          <rect x="76" y="84" width="88" height="6" rx="2" fill="#0f2342"/>
+          <rect x="86" y="90" width="5" height="33" fill="#334155"/>
+          <rect x="148" y="90" width="5" height="33" fill="#334155"/>
+          ${baseHead(160, 56)}
+          <rect x="94" y="56" width="52" height="18" rx="7" fill="#0f2342"/>
+          <rect x="94" y="74" width="11" height="49" rx="4" fill="#0284c7"/>
+          <line x1="142" y1="68" x2="146" y2="84" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <path d="M132 62 L122 46 L122 72" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <rect x="114" y="70" width="16" height="8" rx="2" fill="#0f2342"/>
+          ${arrow("M108,88 L108,64")}${arrowHead(108, 62, -90)}`,
+
+        'australian-pullup': `${floor}
+          <rect x="152" y="68" width="6" height="55" fill="#334155"/>
+          <rect x="144" y="120" width="22" height="4" fill="#334155"/>
+          ${baseHead(168, 72)}
+          <path d="M62 118 L148 72 L154 83 L68 123 Z" fill="#0f2342"/>
+          <line x1="142" y1="78" x2="152" y2="68" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M112,86 L126,72")}${arrowHead(128, 70, -45)}`,
+
+        'superman': `${floor}
+          ${baseHead(162, 102)}
+          <path d="M66 114 Q112 122 152 108 L150 118 Q112 126 66 120 Z" fill="#0f2342"/>
+          <line x1="150" y1="110" x2="184" y2="100" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <line x1="68" y1="116" x2="46" y2="104" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M52,118 L52,98")}${arrowHead(52, 96, -90)}
+          ${arrow("M176,116 L176,96")}${arrowHead(176, 94, -90)}`,
+
+        'chest-fly-pulley': `${floor}${pulleyTower(42)}${pulleyTower(198)}
+          <line x1="45" y1="45" x2="108" y2="66" stroke="#94a3b8" stroke-width="2"/>
+          <line x1="195" y1="45" x2="132" y2="66" stroke="#94a3b8" stroke-width="2"/>
+          ${baseHead(120, 34)}
+          <rect x="108" y="46" width="24" height="42" rx="8" fill="#0f2342"/>
+          <rect x="109" y="86" width="10" height="36" rx="4" fill="#0284c7"/>
+          <rect x="121" y="86" width="10" height="36" rx="4" fill="#0284c7"/>
+          <path d="M108 52 L92 62 L108 66" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <path d="M132 52 L148 62 L132 66" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M86,52 L106,64")}${arrowHead(108, 65, 30)}
+          ${arrow("M154,52 L134,64")}${arrowHead(132, 65, 150)}`,
+
+        'bench-press': `${floor}
+          <rect x="66" y="96" width="96" height="6" rx="2" fill="#0f2342"/>
+          <rect x="76" y="102" width="5" height="21" fill="#334155"/>
+          <rect x="148" y="102" width="5" height="21" fill="#334155"/>
+          <rect x="156" y="64" width="5" height="59" fill="#334155"/>
+          ${baseHead(166, 88)}
+          <rect x="94" y="82" width="58" height="14" rx="6" fill="#0f2342"/>
+          <path d="M96 88 L76 92 L76 121" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <line x1="142" y1="84" x2="142" y2="54" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <circle cx="142" cy="52" r="12" fill="#0f2342"/>
+          <circle cx="142" cy="52" r="3" fill="#94a3b8"/>
+          ${arrow("M122,76 L122,52")}${arrowHead(122, 50, -90)}`,
+
+        'leg-press': `${floor}
+          <path d="M58 122 L88 76" stroke="#334155" stroke-width="6" stroke-linecap="round"/>
+          <rect x="82" y="96" width="28" height="6" rx="2" fill="#0f2342"/>
+          <path d="M148 48 L174 88" stroke="#0f2342" stroke-width="7" stroke-linecap="round"/>
+          ${baseHead(74, 68)}
+          <path d="M80 78 L98 96 L88 102 L72 84 Z" fill="#0f2342"/>
+          <line x1="96" y1="96" x2="156" y2="66" stroke="#0284c7" stroke-width="8" stroke-linecap="round"/>
+          ${arrow("M134,54 L154,44")}${arrowHead(156, 43, -26)}`,
+
+        'leg-extension': `${floor}
+          <rect x="80" y="54" width="6" height="46" fill="#334155"/>
+          <rect x="80" y="94" width="44" height="6" rx="2" fill="#0f2342"/>
+          <rect x="98" y="100" width="5" height="23" fill="#334155"/>
+          ${baseHead(92, 42)}
+          <rect x="86" y="54" width="16" height="38" rx="6" fill="#0f2342"/>
+          <line x1="98" y1="92" x2="154" y2="92" stroke="#0284c7" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="152" cy="84" r="5" fill="#0f2342"/>
+          ${arrow("M122,114 Q142,108 152,96")}${arrowHead(153, 94, -55)}`,
+
+        'leg-curl': `${floor}
+          <rect x="68" y="96" width="104" height="6" rx="2" fill="#0f2342"/>
+          <rect x="78" y="102" width="5" height="21" fill="#334155"/>
+          <rect x="156" y="102" width="5" height="21" fill="#334155"/>
+          ${baseHead(174, 92)}
+          <rect x="102" y="84" width="58" height="12" rx="6" fill="#0f2342"/>
+          <path d="M104 90 L76 90 L86 64" fill="none" stroke="#0284c7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          ${arrow("M68,86 L78,64")}${arrowHead(79, 62, -65)}`,
+
+        'squat': `${floor}
+          ${baseHead(112, 44)}
+          <path d="M98 92 L108 56 L118 58 L108 94 Z" fill="#0f2342"/>
+          <path d="M102 92 L134 92 L134 121" fill="none" stroke="#0284c7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="114" y1="62" x2="152" y2="62" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M84,66 L84,90")}${arrowHead(84, 92, 90)}`,
+
+        'lunge': `${floor}
+          ${baseHead(116, 38)}
+          <rect x="108" y="50" width="16" height="36" rx="6" fill="#0f2342"/>
+          <path d="M118 84 L148 84 L148 121" fill="none" stroke="#0284c7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M112 84 L96 112 L74 112" fill="none" stroke="#0f2342" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          ${arrow("M164,68 L164,90")}${arrowHead(164, 92, 90)}`,
+
+        'wall-sit': `${floor}
+          <rect x="148" y="24" width="8" height="99" fill="#334155"/>
+          ${baseHead(136, 42)}
+          <rect x="132" y="54" width="15" height="38" rx="6" fill="#0f2342"/>
+          <path d="M138 90 L104 90 L104 121" fill="none" stroke="#0284c7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          ${arrow("M88,72 L88,92")}${arrowHead(88, 94, 90)}`,
+
+        'calf-raise': `${floor}
+          ${baseHead(120, 32)}
+          <rect x="112" y="44" width="16" height="40" rx="6" fill="#0f2342"/>
+          <rect x="114" y="84" width="12" height="34" rx="4" fill="#0284c7"/>
+          <rect x="114" y="116" width="18" height="6" rx="3" fill="#0f2342"/>
+          ${arrow("M96,116 L96,96")}${arrowHead(96, 94, -90)}`,
+
+        'hip-thrust': `${floor}
+          <rect x="56" y="92" width="44" height="6" rx="2" fill="#0f2342"/>
+          <rect x="64" y="98" width="5" height="25" fill="#334155"/>
+          <rect x="88" y="98" width="5" height="25" fill="#334155"/>
+          ${baseHead(74, 82)}
+          <rect x="92" y="86" width="56" height="14" rx="6" fill="#0f2342"/>
+          <path d="M144 92 L156 92 L156 121" fill="none" stroke="#0284c7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="122" cy="86" r="11" fill="#0f2342"/>
+          ${arrow("M122,114 L122,96")}${arrowHead(122, 94, -90)}`,
+
+        'rdl': `${floor}
+          ${baseHead(154, 62)}
+          <path d="M98 76 L142 64 L146 76 L102 88 Z" fill="#0f2342"/>
+          <rect x="96" y="82" width="12" height="41" rx="4" fill="#0284c7"/>
+          <line x1="136" y1="74" x2="132" y2="104" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <rect x="124" y="102" width="16" height="8" rx="2" fill="#0f2342"/>
+          ${arrow("M116,54 L138,60")}${arrowHead(140, 61, 18)}`,
+
+        'glute-bridge': `${floor}
+          ${baseHead(72, 114)}
+          <path d="M84 114 L118 90 L150 92 L150 121" fill="none" stroke="#0f2342" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="150" y1="92" x2="150" y2="121" stroke="#0284c7" stroke-width="8" stroke-linecap="round"/>
+          ${arrow("M120,116 L120,96")}${arrowHead(120, 94, -90)}`,
+
+        'donkey-kick': `${floor}
+          ${baseHead(162, 86)}
+          <rect x="102" y="84" width="48" height="14" rx="6" fill="#0f2342"/>
+          <line x1="144" y1="94" x2="144" y2="122" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <path d="M106 94 L106 121 L88 121" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <path d="M104 88 L82 78 L82 54" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          ${arrow("M94,96 Q80,84 74,64")}${arrowHead(73, 62, -105)}`,
+
+        'plank': `${floor}
+          ${baseHead(174, 92)}
+          <path d="M52 118 L156 92 L160 103 L56 123 Z" fill="#0f2342"/>
+          <path d="M150 100 L150 119 L166 119" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <line x1="66" y1="96" x2="162" y2="82" stroke="#f97316" stroke-width="3.5" stroke-linecap="round"/>`,
+
+        'side-plank': `${floor}
+          ${baseHead(172, 84)}
+          <path d="M54 118 L156 84 L160 95 L58 123 Z" fill="#0f2342"/>
+          <path d="M148 92 L148 119 L164 119" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M112,118 L112,102")}${arrowHead(112, 100, -90)}`,
+
+        'dead-bug': `${floor}
+          ${baseHead(74, 112)}
+          <rect x="86" y="108" width="54" height="12" rx="5" fill="#0f2342"/>
+          <line x1="94" y1="112" x2="64" y2="112" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <line x1="104" y1="110" x2="104" y2="78" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <path d="M138 110 L138 90 L162 90" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <line x1="140" y1="114" x2="178" y2="114" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M78,98 L60,98")}${arrowHead(58, 98, 180)}
+          ${arrow("M162,104 L180,104")}${arrowHead(182, 104, 0)}`,
+
+        'bird-dog': `${floor}
+          ${baseHead(156, 84)}
+          <rect x="96" y="82" width="48" height="14" rx="6" fill="#0f2342"/>
+          <line x1="138" y1="92" x2="138" y2="122" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <path d="M102 92 L102 121 L84 121" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <line x1="142" y1="86" x2="184" y2="86" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <line x1="98" y1="86" x2="56" y2="86" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M164,74 L184,74")}${arrowHead(186, 74, 0)}
+          ${arrow("M76,74 L56,74")}${arrowHead(54, 74, 180)}`,
+
+        'crunch': `${floor}
+          ${baseHead(88, 94)}
+          <path d="M96 100 L118 116 L136 116" fill="none" stroke="#0f2342" stroke-width="11" stroke-linecap="round"/>
+          <path d="M136 116 L154 88 L168 121" fill="none" stroke="#0284c7" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+          ${arrow("M74,106 Q78,90 92,84")}${arrowHead(94, 83, -25)}`,
+
+        'cable-crunch': `${floor}${pulleyTower(176)}
+          <line x1="173" y1="24" x2="132" y2="52" stroke="#94a3b8" stroke-width="2"/>
+          ${baseHead(132, 56)}
+          <path d="M104 94 L124 64 L132 72 L112 100 Z" fill="#0f2342"/>
+          <path d="M106 96 L106 118 L84 118" fill="none" stroke="#0284c7" stroke-width="8" stroke-linecap="round"/>
+          ${arrow("M120,44 Q134,50 140,66")}${arrowHead(141, 68, 65)}`,
+
+        'pallof-press': `${floor}${pulleyTower(48)}
+          <line x1="51" y1="64" x2="112" y2="64" stroke="#94a3b8" stroke-width="2"/>
+          ${baseHead(120, 34)}
+          <rect x="108" y="46" width="24" height="42" rx="8" fill="#0f2342"/>
+          <rect x="109" y="86" width="10" height="36" rx="4" fill="#0284c7"/>
+          <rect x="121" y="86" width="10" height="36" rx="4" fill="#0284c7"/>
+          <rect x="106" y="58" width="28" height="10" rx="4" fill="#0284c7"/>
+          ${arrow("M120,72 L120,90")}${arrowHead(120, 92, 90)}`,
+
+        'farmer-walk': `${floor}
+          ${baseHead(120, 34)}
+          <rect x="111" y="46" width="18" height="40" rx="7" fill="#0f2342"/>
+          <line x1="116" y1="84" x2="104" y2="121" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <line x1="124" y1="84" x2="138" y2="121" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <line x1="120" y1="52" x2="120" y2="86" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <rect x="112" y="84" width="16" height="8" rx="2" fill="#0f2342"/>
+          ${arrow("M148,52 L174,52")}${arrowHead(176, 52, 0)}`,
+
+        'burpee': `${floor}
+          ${baseHead(86, 86)}
+          <path d="M36 118 L78 88 L82 98 L40 123 Z" fill="#0f2342"/>
+          <line x1="76" y1="94" x2="76" y2="122" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${baseHead(166, 44)}
+          <rect x="158" y="56" width="16" height="32" rx="6" fill="#0f2342"/>
+          <rect x="160" y="86" width="12" height="24" rx="4" fill="#0284c7"/>
+          <line x1="162" y1="58" x2="156" y2="26" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/>
+          <line x1="170" y1="58" x2="176" y2="26" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/>
+          ${arrow("M192,86 L192,48")}${arrowHead(192, 46, -90)}`,
+
+        'jump-squat': `${floor}
+          ${baseHead(120, 32)}
+          <rect x="110" y="44" width="20" height="34" rx="7" fill="#0f2342"/>
+          <path d="M114 76 L124 94 L116 108" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <line x1="112" y1="50" x2="94" y2="70" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M84,96 L84,56")}${arrowHead(84, 54, -90)}
+          ${arrow("M156,96 L156,56")}${arrowHead(156, 54, -90)}`,
+
+        'jump-rope': `${floor}
+          ${baseHead(120, 38)}
+          <rect x="111" y="50" width="18" height="34" rx="6" fill="#0f2342"/>
+          <rect x="113" y="82" width="14" height="32" rx="4" fill="#0284c7"/>
+          <path d="M90 66 C86 14 154 14 150 66" fill="none" stroke="#475569" stroke-width="2.5"/>
+          ${arrow("M120,122 L120,112")}${arrowHead(120, 110, -90)}`,
+
+        'high-knees': `${floor}
+          ${baseHead(120, 34)}
+          <rect x="112" y="46" width="16" height="36" rx="6" fill="#0f2342"/>
+          <line x1="116" y1="80" x2="112" y2="121" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <path d="M124 80 L146 80 L146 104" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          ${arrow("M162,102 L162,78")}${arrowHead(162, 76, -90)}`,
+
+        'mountain-climber': `${floor}
+          ${baseHead(174, 86)}
+          <path d="M52 118 L156 86 L161 97 L56 123 Z" fill="#0f2342"/>
+          <line x1="152" y1="94" x2="152" y2="122" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          <path d="M94 108 L126 108 L116 120" fill="none" stroke="#0284c7" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          ${arrow("M102,118 L130,118")}${arrowHead(132, 118, 0)}`,
+
+        'commando-plank': `${floor}
+          ${baseHead(94, 92)}
+          <path d="M24 118 L84 92 L88 102 L28 123 Z" fill="#0f2342"/>
+          <path d="M80 100 L80 119 L94 119" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round"/>
+          ${baseHead(198, 76)}
+          <path d="M126 118 L186 76 L191 86 L130 123 Z" fill="#0f2342"/>
+          <line x1="184" y1="84" x2="184" y2="122" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M108,108 L108,84")}${arrowHead(108, 82, -90)}`,
+
+        'lateral-plank-walk': `${floor}
+          ${baseHead(174, 78)}
+          <path d="M54 116 L156 78 L161 89 L58 122 Z" fill="#0f2342"/>
+          <line x1="152" y1="86" x2="152" y2="122" stroke="#0284c7" stroke-width="7" stroke-linecap="round"/>
+          ${arrow("M78,110 L132,110")}${arrowHead(76, 110, 180)}${arrowHead(134, 110, 0)}`,
+
+        'bear-crawl': `${floor}
+          ${baseHead(166, 84)}
+          <rect x="98" y="80" width="54" height="15" rx="7" fill="#0f2342"/>
+          <line x1="146" y1="92" x2="152" y2="122" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          <path d="M104 92 L116 112 L94 116" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M168,68 L194,68")}${arrowHead(196, 68, 0)}`,
+
+        'body-saw': `${floor}
+          ${baseHead(176, 92)}
+          <path d="M54 118 L158 92 L162 103 L58 123 Z" fill="#0f2342"/>
+          <path d="M152 100 L152 119 L168 119" fill="none" stroke="#0284c7" stroke-width="6" stroke-linecap="round"/>
+          ${arrow("M132,80 L166,80")}${arrowHead(130, 80, 180)}${arrowHead(168, 80, 0)}`
+      };
+
+      const inner = templates[type] || templates['squat'];
+      return `<svg viewBox="0 0 240 135" class="w-full h-full">${inner}</svg>`;
+    }
+
+    /**
+     * ============================================================================
+     * 2. DONNÉES PÉDAGOGIQUES COMPLÈTES (BLOC 1, BLOC 2 ET 59 EXERCICES BLOC 3)
+     * ============================================================================
+     */
+    const BLOC1_ATELIERS = [
+      {
+        id: 'b1-1',
+        num: '1/5',
+        name: 'Commando Plank',
+        subtitle: 'Gainage dynamique anti-rotation & poussée des bras',
+        levels: ['N1 : Lent', 'N2 : Continu', 'N3 : Rapide'],
+        svg: 'commando-plank',
+        safety: 'Garde les pieds écartés de la largeur du bassin pour stabiliser les hanches et alterne obligatoirement le bras moteur.',
+        steps: [
+          '<strong>Départ :</strong> En planche sur les avant-bras, coudes sous les épaules, pieds écartés de la largeur du bassin.',
+          '<strong>Montée :</strong> Pose une main au sol à la place du coude, puis l’autre, pour passer en planche haute bras tendus.',
+          '<strong>Descente :</strong> Repose un avant-bras au sol, puis l’autre, pour revenir en planche basse.',
+          '<strong>Alternance :</strong> Change de bras moteur à chaque montée : une fois à droite, une fois à gauche.',
+          '<strong>Stabilité & Respiration :</strong> Limite au maximum la rotation du bassin à chaque appui et respire en continu.'
+        ],
+        criteria: [
+          'Pieds écartés de la largeur du bassin',
+          'Bras moteur alterné à chaque montée',
+          'Bassin stable, sans rotation ni balancement',
+          'Corps aligné en planche basse comme en planche haute',
+          'Transitions fluides, sans pause'
+        ]
+      },
+      {
+        id: 'b1-2',
+        num: '2/5',
+        name: 'Marche latérale en planche',
+        subtitle: 'Stabilité scapulaire & gainage latéral en déplacement',
+        levels: ['N1 : Lent', 'N2 : Continu', 'N3 : Rapide'],
+        svg: 'lateral-plank-walk',
+        safety: 'Ne monte jamais les fesses lors du déplacement latéral : les épaules restent à l’aplomb des mains.',
+        steps: [
+          '<strong>Départ :</strong> En planche haute, bras tendus, mains sous les épaules, corps parfaitement gainé.',
+          '<strong>Pas latéral :</strong> Déplace en même temps la main et le pied du même côté pour effectuer un pas latéral.',
+          '<strong>Retour :</strong> Rapproche l’autre main et l’autre pied pour retrouver la largeur de départ.',
+          '<strong>Stabilité :</strong> Le bassin reste fixe et aligné avec les épaules : il ne monte pas et ne se balance pas.',
+          '<strong>Respiration :</strong> Respire en continu pendant tout le déplacement sans bloquer ta cage thoracique.'
+        ],
+        criteria: [
+          'Mains et pieds se déplacent simultanément',
+          'Bras tendus, épaules au-dessus des mains',
+          'Bassin stable : ni fesses en l’air, ni balancement',
+          'Pas de même longueur à droite et à gauche',
+          'Respiration continue'
+        ]
+      },
+      {
+        id: 'b1-3',
+        num: '3/5',
+        name: 'Planche + tape (face à partenaire)',
+        subtitle: 'Gainage anti-rotation & réactivité sur 3 appuis',
+        levels: ['N1 : Lent', 'N2 : Continu', 'N3 : Rapide'],
+        svg: 'plank-shoulder-tap',
+        safety: 'Verrouille les abdominaux et les fessiers avant de décoller la main pour éviter toute torsion lombaire.',
+        steps: [
+          '<strong>Départ :</strong> Face à ton partenaire, en planche haute, bras tendus, mains sous les épaules.',
+          '<strong>Action :</strong> Décolle une main et tape dans la main opposée de ton partenaire, repose-la, puis change de main.',
+          '<strong>Gainage :</strong> Maintiens le corps aligné de la tête aux talons en serrant fort abdominaux et fessiers.',
+          '<strong>Anti-rotation :</strong> Bassin totalement verrouillé : ni balancement latéral, ni rotation quand la main décolle.',
+          '<strong>Respiration :</strong> Expire brièvement à chaque tape et respire en continu sur toute la série.'
+        ],
+        criteria: [
+          'Mains sous les épaules, bras d’appui tendu',
+          'Corps aligné de la tête aux talons',
+          'Bassin stable, zéro rotation au décollement',
+          'Tapes en alternance, mouvement contrôlé',
+          'Respiration continue'
+        ]
+      },
+      {
+        id: 'b1-4',
+        num: '4/5',
+        name: 'Bear Crawl sportif',
+        subtitle: 'Coordination croisée & gainage global en quadrupédie',
+        levels: ['N1 : Avant', 'N2 : Aller-retour', 'N3 : Changement de direction'],
+        svg: 'bear-crawl',
+        safety: 'Garde le dos plat comme une table : les genoux frôlent le sol à 2-3 cm sans jamais se relever.',
+        steps: [
+          '<strong>Départ :</strong> À quatre pattes, mains sous les épaules, genoux sous les hanches. Décolle les genoux de 2 à 3 cm.',
+          '<strong>Déplacement :</strong> Avance la main droite et le pied gauche ensemble (petits pas), puis la main gauche et le pied droit.',
+          '<strong>Ras du sol :</strong> Les genoux restent à 2-3 cm du sol et le dos reste plat, strictement à l’horizontale.',
+          '<strong>Stabilité :</strong> Le bassin ne se balance pas d’un côté à l’autre. Conserve un rythme régulier.',
+          '<strong>Respiration :</strong> Respire de manière fluide et continue pendant tout le déplacement.'
+        ],
+        criteria: [
+          'Mouvement croisé : main droite + pied gauche, puis l’inverse',
+          'Genoux maintenus à 2-3 cm du sol, sans le toucher',
+          'Dos plat et horizontal',
+          'Bassin stable : aucun balancement latéral',
+          'Petits pas, rythme régulier'
+        ]
+      },
+      {
+        id: 'b1-5',
+        num: '5/5',
+        name: 'Body Saw',
+        subtitle: 'Gainage profond des abdominaux & contrôle de rétroversion',
+        levels: ['N1 : Petite amplitude', 'N2 : Standard', 'N3 : Grande amplitude'],
+        svg: 'body-saw',
+        safety: 'Stoppe le recul dès que tu sens le bas du dos se creuser : le bassin reste en rétroversion.',
+        steps: [
+          '<strong>Départ :</strong> En planche sur les avant-bras, coudes sous les épaules, appui sur les pointes de pieds.',
+          '<strong>Action :</strong> Fais glisser le corps d’avant en arrière : le mouvement part uniquement des épaules et des chevilles.',
+          '<strong>Recul :</strong> Au recul, garde le bassin basculé vers l’arrière (rétroversion) : zéro cambrure lombaire.',
+          '<strong>Retour :</strong> Reviens à la position de départ (épaules au-dessus des coudes) en contrôlant le mouvement.',
+          '<strong>Respiration :</strong> Respire en continu, sans bloquer ta respiration lors du recul.'
+        ],
+        criteria: [
+          'Coudes sous les épaules au départ',
+          'Corps rigide, aligné de la tête aux talons',
+          'Mouvement initié par les épaules et les chevilles',
+          'Bassin en rétroversion, aucune cambrure au recul',
+          'Amplitude contrôlée et régulière'
+        ]
+      }
+    ];
+
+    const BLOC2_EXERCISES = {
+      burpees: {
+        name: 'Burpees',
+        subtitle: 'Cardio complet & explosivité',
+        svg: 'burpee',
+        safety: 'Verrouille la sangle abdominale lors du passage en planche pour ne jamais creuser le bas du dos.',
+        steps: [
+          '<strong>Départ :</strong> Debout, pieds écartés de la largeur des épaules, bras le long du corps.',
+          '<strong>Flexion :</strong> Fléchis les jambes et pose les mains à plat au sol devant toi.',
+          '<strong>Planche :</strong> Envoie les pieds en arrière pour te retrouver en planche haute, bras tendus.',
+          '<strong>Retour :</strong> Ramène les pieds près des mains en un seul mouvement dynamique.',
+          '<strong>Saut :</strong> Saute verticalement en tendant le corps, bras levés, et amortis sur l’avant-pied.'
+        ],
+        criteria: [
+          'Mains au sol, sous les épaules, en planche',
+          'Bassin verrouillé en planche : le dos ne se creuse pas',
+          'Pieds ramenés près des mains avant de sauter',
+          'Saut complet, bras levés',
+          'Réception amortie, enchaînement fluide et continu'
+        ]
+      },
+      squats: {
+        name: 'Squats',
+        subtitle: 'Renforcement du bas du corps',
+        svg: 'squat',
+        safety: 'Garde les talons ancrés au sol et les genoux dans l’axe des pointes de pieds.',
+        steps: [
+          '<strong>Placement :</strong> Debout, pieds écartés de la largeur des épaules, pointes légèrement ouvertes, bras tendus devant toi.',
+          '<strong>Descente :</strong> Pousse les fesses en arrière et fléchis les genoux, comme pour t’asseoir.',
+          '<strong>Position basse :</strong> Descends jusqu’à ce que les cuisses soient parallèles au sol, dos plat, regard horizontal.',
+          '<strong>Alignement :</strong> Les genoux restent dans l’axe des pieds, sans jamais rentrer vers l’intérieur.',
+          '<strong>Remontée :</strong> Expire en poussant fort dans les talons pour te relever jambes tendues.'
+        ],
+        criteria: [
+          'Pieds à la largeur des épaules, pointes légèrement ouvertes',
+          'Cuisses parallèles au sol en position basse',
+          'Dos plat, regard horizontal',
+          'Genoux dans l’axe des pieds, talons au sol',
+          'Remontée complète, jambes tendues'
+        ]
+      },
+      pompes: {
+        name: 'Pompes',
+        subtitle: 'Poussée du haut du corps',
+        svg: 'pushup',
+        safety: 'Place les coudes à 45° du buste (jamais en croix à 90°) pour protéger les épaules.',
+        steps: [
+          '<strong>Appuis :</strong> Mains écartées de la largeur des épaules, corps aligné des épaules aux talons.',
+          '<strong>Gainage :</strong> Serre les abdominaux et les fessiers : aucun creux dans le bas du dos.',
+          '<strong>Descente :</strong> Fléchis les coudes à 45° du buste jusqu’à ce que la poitrine frôle le sol.',
+          '<strong>Poussée :</strong> Expire en poussant jusqu’à l’extension complète des bras.',
+          '<strong>Adaptation :</strong> Passe sur les genoux si le bassin décroche en fin de série.'
+        ],
+        criteria: [
+          'Mains écartées de la largeur des épaules',
+          'Corps aligné de la tête aux talons',
+          'Coudes à 45° du buste',
+          'Poitrine proche du sol, sans cambrer',
+          'Extension complète des bras et expiration à la poussée'
+        ]
+      },
+      dips_banc: {
+        name: 'Dips sur banc',
+        subtitle: 'Triceps & épaules',
+        svg: 'dips',
+        safety: 'Garde le dos tout près du rebord du banc et ne descends pas au-delà de 90° de flexion des coudes.',
+        steps: [
+          '<strong>Placement :</strong> Mains sur le rebord du banc, doigts vers l’avant, fesses décollées devant le banc.',
+          '<strong>Départ :</strong> Bras tendus, dos proche du banc, épaules basses loin des oreilles.',
+          '<strong>Action :</strong> Fléchis les coudes vers l’arrière jusqu’à 90°, puis repousse fort pour retendre les bras.',
+          '<strong>Adaptation :</strong> Jambes fléchies pieds à plat (plus facile) ou jambes tendues sur les talons (plus difficile).',
+          '<strong>Respiration :</strong> Inspire à la descente, expire en repoussant.'
+        ],
+        criteria: [
+          'Mains sur le rebord, doigts vers l’avant',
+          'Dos proche du banc tout au long du mouvement',
+          'Coudes fléchis vers l’arrière, pas sur les côtés',
+          'Flexion jusqu’à 90° et extension complète des bras',
+          'Épaules basses'
+        ]
+      },
+      fentes_alt: {
+        name: 'Fentes alternées',
+        subtitle: 'Quadriceps, fessiers & équilibre',
+        svg: 'lunge',
+        safety: 'Ne laisse pas le genou avant dépasser la pointe du pied ni rentrer vers l’intérieur.',
+        steps: [
+          '<strong>Pas :</strong> Debout, fais un grand pas en avant avec une jambe.',
+          '<strong>Descente :</strong> Fléchis les deux genoux à 90° : le genou arrière frôle le sol sans le toucher.',
+          '<strong>Posture :</strong> Buste droit, abdominaux serrés, regard fixé droit devant.',
+          '<strong>Retour :</strong> Pousse fort sur le talon de la jambe avant pour revenir debout.',
+          '<strong>Alternance :</strong> Change de jambe à chaque répétition : droite, gauche, droite...'
+        ],
+        criteria: [
+          'Grand pas en avant',
+          'Deux genoux à 90°',
+          'Genou arrière qui frôle le sol sans le toucher',
+          'Buste droit, abdominaux serrés',
+          'Genou avant dans l’axe du pied'
+        ]
+      },
+      squats_sautes: {
+        name: 'Squats sautés',
+        subtitle: 'Pliométrie & puissance',
+        svg: 'jump-squat',
+        safety: 'Amortis chaque réception en souplesse (pointes de pieds puis talons) en fléchissant immédiatement les genoux.',
+        steps: [
+          '<strong>Départ :</strong> Pieds écartés de la largeur des épaules, descends en demi-squat, dos droit.',
+          '<strong>Impulsion :</strong> Pousse fort dans le sol et saute en extension explosive vers le haut.',
+          '<strong>Réception :</strong> Réceptionne en souplesse : pointes puis talons, genoux fléchis.',
+          '<strong>Enchaînement :</strong> Enchaîne le saut suivant sans pause, dans un squat fluide.',
+          '<strong>Respiration :</strong> Expire vivement à chaque impulsion.'
+        ],
+        criteria: [
+          'Demi-squat avant l’impulsion',
+          'Extension explosive vers le haut',
+          'Réception souple : pointes puis talons',
+          'Genoux stables, dans l’axe des pieds',
+          'Enchaînement fluide sans pause'
+        ]
+      },
+      corde: {
+        name: 'Corde à sauter',
+        subtitle: 'Endurance cardio & appuis',
+        svg: 'jump-rope',
+        safety: 'Fais tourner la corde uniquement avec les poignets en gardant les coudes proches des côtes.',
+        steps: [
+          '<strong>Bras :</strong> Coudes proches des côtes, mains placées à hauteur des hanches.',
+          '<strong>Rotation :</strong> La rotation de la corde vient exclusivement des poignets, pas des épaules.',
+          '<strong>Sauts :</strong> Fais des rebonds courts et dynamiques sur l’avant-pied, de 2 à 3 cm du sol.',
+          '<strong>Posture :</strong> Regard horizontal, buste droit et gainé.',
+          '<strong>Respiration :</strong> Respire de façon régulière, à un rythme constant.'
+        ],
+        criteria: [
+          'Coudes proches des côtes',
+          'Rotation assurée par les poignets',
+          'Rebonds courts (2-3 cm) sur l’avant-pied',
+          'Regard horizontal, buste droit',
+          'Respiration régulière'
+        ]
+      },
+      montees_genoux: {
+        name: 'Montées de genoux',
+        subtitle: 'Fréquence gestuelle & cardio',
+        svg: 'high-knees',
+        safety: 'Garde le buste droit sans te pencher en arrière et amortis sur l’avant-pied.',
+        steps: [
+          '<strong>Action :</strong> Cours sur place en montant activement les genoux à hauteur du bassin.',
+          '<strong>Bras :</strong> Balance activement les bras, fléchis à 90°, en opposition avec les jambes.',
+          '<strong>Appuis :</strong> Contacts brefs et dynamiques au sol, sur la pointe de pied.',
+          '<strong>Posture :</strong> Buste droit, abdominaux engagés, regard devant.',
+          '<strong>Rythme :</strong> Garde un rythme rapide et régulier sur toute la durée de travail.'
+        ],
+        criteria: [
+          'Genoux montés à hauteur du bassin',
+          'Bras fléchis à 90°, en opposition aux jambes',
+          'Contacts brefs sur la pointe de pied',
+          'Buste droit',
+          'Rythme rapide et régulier'
+        ]
+      },
+      mountain_climbers: {
+        name: 'Mountain Climbers',
+        subtitle: 'Cardio & gainage dynamique',
+        svg: 'mountain-climber',
+        safety: 'Maintiens les épaules fixes au-dessus des mains et évite tout rebond des fesses vers le plafond.',
+        steps: [
+          '<strong>Départ :</strong> Planche haute, bras tendus, mains à l’aplomb des épaules.',
+          '<strong>Action :</strong> Ramène un genou vers la poitrine, puis l’autre, en alternance rapide.',
+          '<strong>Stabilité :</strong> Les épaules restent fixes au-dessus des mains sans reculer.',
+          '<strong>Bassin :</strong> Le bassin reste bas et aligné : il ne rebondit pas.',
+          '<strong>Respiration :</strong> Respire en continu sur un rythme régulier.'
+        ],
+        criteria: [
+          'Mains sous les épaules, bras tendus',
+          'Corps aligné, bassin bas',
+          'Genoux ramenés vers la poitrine, en alternance',
+          'Épaules fixes au-dessus des mains',
+          'Aucun rebond du bassin'
+        ]
+      },
+      commando: BLOC1_ATELIERS[0],
+      bear_crawl: BLOC1_ATELIERS[3]
+    };
+
+    const BLOC2_MODULES = [
+      { id: 'A', title: 'Module A · Haut du corps', tag: 'Poussée & Gainage', color: 'sky', exercises: ['burpees', 'pompes', 'dips_banc', 'squats'] },
+      { id: 'B', title: 'Module B · Bas du corps', tag: 'Membres inférieurs', color: 'emerald', exercises: ['burpees', 'fentes_alt', 'squats_sautes', 'squats'] },
+      { id: 'C', title: 'Module C · Cardio', tag: 'Souffle & Fréquence', color: 'orange', exercises: ['burpees', 'corde', 'montees_genoux', 'squats'] },
+      { id: 'D', title: 'Module D · Polyvalent', tag: 'Full Body', color: 'indigo', exercises: ['burpees', 'mountain_climbers', 'pompes', 'squats'] },
+      { id: 'E', title: 'Module E · Gainage dynamique', tag: 'Tronc & Quadrupédie', color: 'rose', exercises: ['burpees', 'commando', 'bear_crawl', 'squats'] }
+    ];
+
+    /**
+     * RÉPERTOIRE EXHAUSTIF DES 59 EXERCICES DU BLOC 3
+     * Zones : Épaules (7), Bras · Biceps et Triceps (8), Dos (8), Torse · Pectoraux (8), Cuisses et Mollets (10), Fessiers (9), Abdomen · Gainage (9)
+     * Modalités : 'Machines guidées / Poulies', 'Charges non guidées', 'Poids de corps'
+     */
+    const EXERCISES_59 = [
+      // ===================== 1. ÉPAULES (7) =====================
+      {
+        id: 'ep-1', zone: 'Épaules', bodyRegion: 'Haut du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Élévation latérale unilatérale à la poulie basse',
+        subtitle: 'Deltoïde moyen · Tension continue à la poulie',
+        svg: 'pulley-lat-raise',
+        safety: 'Poulie réglée tout en bas, charge légère. Monte le bras jusqu’à l’horizontale sans hausser l’épaule ni incliner le buste.',
+        steps: [
+          '<strong>Installation :</strong> Règle la poulie en position basse, saisis la poignée avec la main opposée à la colonne et place-toi de profil.',
+          '<strong>Départ :</strong> Pieds écartés largeur bassin, buste droit, main libre sur la hanche, bras actif légèrement fléchi devant la cuisse.',
+          '<strong>Phase active :</strong> Élève le bras latéralement jusqu’à l’horizontale (hauteur d’épaule) en gardant le coude légèrement fléchi.',
+          '<strong>Retour contrôlé :</strong> Redescends lentement la poignée sur 2 à 3 secondes en freinant la charge jusqu’à la cuisse.',
+          '<strong>Respiration :</strong> Expire pendant l’élévation du bras, inspire durant la descente contrôlée.'
+        ],
+        criteria: ['Poulie réglée en position basse', 'Coude légèrement fléchi et verrouillé', 'Arrêt du mouvement à hauteur d’épaule', 'Buste immobile sans balancement latéral', 'Descente freinée sans laisser claquer les plaques']
+      },
+      {
+        id: 'ep-2', zone: 'Épaules', bodyRegion: 'Haut du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Oiseau unilatéral à la poulie',
+        subtitle: 'Deltoïde postérieur · Posture d’épaule',
+        svg: 'pulley-rear-delt',
+        safety: 'Tirer le bras vers l’extérieur sans hausser l’épaule ni pivoter le buste.',
+        steps: [
+          '<strong>Installation :</strong> Place la poulie à hauteur d’épaule ou de poitrine, saisis le câble directement ou la poignée avec la main opposée.',
+          '<strong>Départ :</strong> Recule d’un pas, genoux déverrouillés, buste légèrement incliné vers l’avant, dos plat et gainé.',
+          '<strong>Phase active :</strong> Tire le bras tendu (coude souple) vers l’arrière et l’extérieur en rapprochant l’omoplate.',
+          '<strong>Retour contrôlé :</strong> Ramène lentement le bras devant toi en conservant l’épaule basse.',
+          '<strong>Respiration :</strong> Expire en ouvrant le bras vers l’arrière, inspire au retour.'
+        ],
+        criteria: ['Épaule maintenue basse loin de l’oreille', 'Trajet horizontal du bras vers l’arrière', 'Aucune rotation du tronc pendant le tirage', 'Dos neutre et gainé', 'Contrôle total de la phase de retour']
+      },
+      {
+        id: 'ep-3', zone: 'Épaules', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Développé militaire avec haltères',
+        subtitle: 'Deltoïdes antérieur & moyen · Poussée verticale',
+        svg: 'db-shoulder-press',
+        safety: 'Tronc gainé, abdos et fessiers serrés : ne jamais cambrer le bas du dos lors de la poussée.',
+        steps: [
+          '<strong>Installation :</strong> Debout (pieds largeur bassin) ou assis sur banc dossier vertical, un haltère dans chaque main à hauteur d’épaules.',
+          '<strong>Départ :</strong> Paumes orientées vers l’avant, avant-bras verticaux, coudes légèrement en avant du plan du buste.',
+          '<strong>Phase active :</strong> Pousse les deux haltères simultanément au-dessus de la tête sans verrouiller brutalement les coudes.',
+          '<strong>Retour contrôlé :</strong> Redescends les haltères jusqu’au niveau des oreilles/épaules en maîtrisant la trajectoire.',
+          '<strong>Respiration :</strong> Expire en poussant les charges vers le haut, inspire à la descente.'
+        ],
+        criteria: ['Abdominaux et fessiers contractés (zéro cambrure)', 'Avant-bras verticaux sous les haltères', 'Trajectoire symétrique des deux bras', 'Épaules basses en fin de poussée', 'Descente maîtrisée jusqu’aux épaules']
+      },
+      {
+        id: 'ep-4', zone: 'Épaules', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Élévations latérales avec haltères',
+        subtitle: 'Deltoïde moyen · Isolation',
+        svg: 'db-lat-raise',
+        safety: 'Coudes légèrement fléchis, charge modérée permettant de monter sans élan du bassin.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds largeur bassin, un haltère léger dans chaque main le long des cuisses.',
+          '<strong>Départ :</strong> Genoux souples, buste droit, épaules basses et coudes légèrement fléchis.',
+          '<strong>Phase active :</strong> Élève les bras sur les côtés jusqu’à l’horizontale (les coudes guident le mouvement).',
+          '<strong>Retour contrôlé :</strong> Redescends lentement les haltères le long du corps sans les laisser tomber.',
+          '<strong>Respiration :</strong> Expire à la montée des bras, inspire lors de la descente.'
+        ],
+        criteria: ['Coudes légèrement fléchis pendant tout le geste', 'Montée arrêtée à hauteur des épaules', 'Absence d’élan ou de balancement du tronc', 'Poignets neutres alignés avec les avant-bras', 'Descente lente et contrôlée']
+      },
+      {
+        id: 'ep-5', zone: 'Épaules', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Oiseau buste incliné avec haltères',
+        subtitle: 'Deltoïde postérieur & fixateurs d’omoplates',
+        svg: 'db-rear-delt',
+        safety: 'Dos parfaitement neutre (plat) et charge légère pour ne pas solliciter les lombaires.',
+        steps: [
+          '<strong>Installation :</strong> Pieds largeur bassin, fléchis légèrement les genoux et penche le buste à 45° vers l’avant, dos plat.',
+          '<strong>Départ :</strong> Bras pendants sous les épaules, haltères légers en prise neutre, coudes légèrement fléchis.',
+          '<strong>Phase active :</strong> Écarte les bras sur les côtés en serrant les omoplates jusqu’à l’horizontale.',
+          '<strong>Retour contrôlé :</strong> Ramène doucement les haltères sous la poitrine en gardant le buste fixe.',
+          '<strong>Respiration :</strong> Expire à l’ouverture des bras, inspire au retour.'
+        ],
+        criteria: ['Dos plat et nuque alignée dans le prolongement', 'Buste immobile (ne se redresse pas à chaque rép.)', 'Coudes légèrement fléchis', 'Charge légère permettant une exécution propre', 'Serrage des omoplates en haut du mouvement']
+      },
+      {
+        id: 'ep-6', zone: 'Épaules', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Pompes piquées',
+        subtitle: 'Deltoïdes & triceps · Poussée verticale au poids de corps',
+        svg: 'pike-pushup',
+        safety: 'Adapter l’inclinaison du buste à son niveau (plus les pieds sont proches des mains, plus c’est difficile).',
+        steps: [
+          '<strong>Installation :</strong> En appui mains et pointes de pieds au sol, monte les fesses vers le plafond pour former un « V » inversé.',
+          '<strong>Départ :</strong> Mains écartées largeur d’épaules, tête relâchée dans l’axe des bras, jambes tendues ou genoux souples.',
+          '<strong>Phase active :</strong> Fléchis les coudes vers l’arrière pour amener le sommet du crâne vers le sol juste devant les mains.',
+          '<strong>Retour contrôlé :</strong> Repousse fort dans les paumes pour revenir en position de « V » inversé bras tendus.',
+          '<strong>Respiration :</strong> Inspire à la descente de la tête, expire lors de la poussée.'
+        ],
+        criteria: ['Bassin haut formant un angle fermé', 'Descente de la tête en avant des mains (triangle)', 'Coudes orientés vers l’arrière et non écartés', 'Amplitude maîtrisée sans choc au sol', 'Inclinaison adaptée à son niveau de force']
+      },
+      {
+        id: 'ep-7', zone: 'Épaules', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Planche avec touches d’épaules',
+        subtitle: 'Stabilité d’épaule & gainage anti-rotation',
+        svg: 'plank-shoulder-tap',
+        safety: 'Bassin totalement stable : écarte légèrement les pieds pour empêcher les hanches de basculer.',
+        steps: [
+          '<strong>Installation :</strong> En planche haute bras tendus, mains sous les épaules, pieds écartés un peu plus large que le bassin.',
+          '<strong>Départ :</strong> Corps aligné de la tête aux talons, abdominaux et fessiers contractés au maximum.',
+          '<strong>Phase active :</strong> Décolle lentement une main pour venir toucher l’épaule opposée sans bouger le bassin.',
+          '<strong>Retour contrôlé :</strong> Repose la main sous l’épaule avec contrôle, puis alterne avec l’autre bras.',
+          '<strong>Respiration :</strong> Expire lors de la touche d’épaule, respire de manière fluide.'
+        ],
+        criteria: ['Bassin verrouillé sans rotation latérale', 'Mains replacées exactement sous les épaules', 'Bras d’appui tendu et épaule repoussée du sol', 'Alignement tête-bassin-talons maintenu', 'Rythme lent et maîtrisé']
+      },
+
+      // ===================== 2. BRAS · BICEPS ET TRICEPS (8) =====================
+      {
+        id: 'br-1', zone: 'Bras · Biceps et Triceps', bodyRegion: 'Haut du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Curl biceps à la poulie basse',
+        subtitle: 'Biceps brachial · Tension continue',
+        svg: 'pulley-biceps',
+        safety: 'Coudes fixes collés contre le buste : ne tire pas avec le bas du dos.',
+        steps: [
+          '<strong>Installation :</strong> Règle la poulie tout en bas, fixe une barre droite ou corde et place-toi face à la machine.',
+          '<strong>Départ :</strong> Pieds largeur bassin, genoux souples, buste droit, coudes verrouillés contre les côtes.',
+          '<strong>Phase active :</strong> Fléchis uniquement les avant-bras pour monter la poignée vers les épaules sans avancer les coudes.',
+          '<strong>Retour contrôlé :</strong> Redescends la charge lentement jusqu’à l’extension quasi complète des bras.',
+          '<strong>Respiration :</strong> Expire en fléchissant les bras, inspire à la descente.'
+        ],
+        criteria: ['Coudes fixes collés le long du buste', 'Buste droit sans élan lombaire', 'Poignets verrouillés dans l’axe des avant-bras', 'Amplitude complète de flexion/extension', 'Descente freinée sans choc des plaques']
+      },
+      {
+        id: 'br-2', zone: 'Bras · Biceps et Triceps', bodyRegion: 'Haut du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Extension triceps à la poulie haute',
+        subtitle: 'Triceps brachial · Poussée vers le bas',
+        svg: 'pulley-triceps',
+        safety: 'Coudes serrés près du corps : seuls les avant-bras se déplacent.',
+        steps: [
+          '<strong>Installation :</strong> Règle la poulie en position haute avec barre courte ou corde, saisis la prise mains largeur épaules.',
+          '<strong>Départ :</strong> Buste très légèrement incliné vers l’avant, abdos gainés, coudes collés aux flancs à 90°.',
+          '<strong>Phase active :</strong> Pousse la poignée vers le bas jusqu’à tendre complètement les bras le long des cuisses.',
+          '<strong>Retour contrôlé :</strong> Laisse remonter les avant-bras jusqu’à 90° sans décoller les coudes du buste.',
+          '<strong>Respiration :</strong> Expire en poussant vers le bas, inspire à la remontée.'
+        ],
+        criteria: ['Coudes fixes près du corps tout au long du geste', 'Extension complète des bras en bas', 'Épaules basses (ne s’enroulent pas vers l’avant)', 'Tronc gainé et immobile', 'Remontée contrôlée jusqu’à 90°']
+      },
+      {
+        id: 'br-3', zone: 'Bras · Biceps et Triceps', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Curl alterné avec haltères',
+        subtitle: 'Biceps brachial · Travail unilatéral',
+        svg: 'db-curl',
+        safety: 'Éviter tout balancement du buste : si tu dois donner un élan, la charge est trop lourde.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds largeur bassin, un haltère dans chaque main le long du corps.',
+          '<strong>Départ :</strong> Épaules basses, omoplates fixées, coudes près du buste, paumes vers les cuisses.',
+          '<strong>Phase active :</strong> Fléchis un bras en tournant la paume vers le haut (supination) jusqu’à amener l’haltère vers l’épaule.',
+          '<strong>Retour contrôlé :</strong> Redescends l’haltère lentement en revenant en position initiale, puis change de bras.',
+          '<strong>Respiration :</strong> Expire à la montée de l’haltère, inspire à la descente.'
+        ],
+        criteria: ['Zéro balancement du buste ou des épaules', 'Coudes maintenus près des côtes', 'Alternance fluide droite / gauche', 'Contrôle complet de la phase descendante', 'Charge adaptée permettant une technique stricte']
+      },
+      {
+        id: 'br-4', zone: 'Bras · Biceps et Triceps', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Curl marteau avec haltères',
+        subtitle: 'Biceps & brachial antérieur · Prise neutre',
+        svg: 'db-curl',
+        safety: 'Poignets neutres (pouces vers le haut) verrouillés du début à la fin.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds largeur bassin, un haltère dans chaque main en prise neutre (paumes face à face).',
+          '<strong>Départ :</strong> Buste droit, abdominaux serrés, coudes fixes le long des flancs.',
+          '<strong>Phase active :</strong> Fléchis les avant-bras en gardant les pouces dirigés vers le plafond (prise marteau).',
+          '<strong>Retour contrôlé :</strong> Redescends lentement les haltères jusqu’en bas sans relâcher la tension.',
+          '<strong>Respiration :</strong> Expire pendant la flexion, inspire lors de la descente.'
+        ],
+        criteria: ['Poignets neutres alignés (prise marteau)', 'Coudes immobiles contre le buste', 'Buste stable sans élan arrière', 'Descente lente et maîtrisée', 'Absence d’à-coups']
+      },
+      {
+        id: 'br-5', zone: 'Bras · Biceps et Triceps', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Extension triceps au-dessus de la tête avec haltère',
+        subtitle: 'Longue portion du triceps · Étirement & extension',
+        svg: 'db-overhead-triceps',
+        safety: 'Garder les coudes stables pointés vers le plafond et le tronc gainé sans cambrer.',
+        steps: [
+          '<strong>Installation :</strong> Assis sur banc (ou debout pieds décalés), tiens un haltère à deux mains au-dessus de la tête.',
+          '<strong>Départ :</strong> Bras tendus vers le plafond, coudes serrés près de la tête, abdominaux contractés.',
+          '<strong>Phase active (descente) :</strong> Fléchis uniquement les coudes pour descendre l’haltère derrière la nuque de manière contrôlée.',
+          '<strong>Phase active (poussée) :</strong> Repousse l’haltère vers le plafond en tendant les bras sans écarter les coudes.',
+          '<strong>Respiration :</strong> Inspire à la descente derrière la tête, expire en tendant les bras.'
+        ],
+        criteria: ['Coudes serrés et fixes pointés vers le haut', 'Bas du dos gainé sans hypercambrure', 'Descente contrôlée derrière la tête', 'Extension complète des bras vers le haut', 'Charge maîtrisée à deux mains']
+      },
+      {
+        id: 'br-6', zone: 'Bras · Biceps et Triceps', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Pompes serrées',
+        subtitle: 'Triceps & intérieur des pectoraux',
+        svg: 'pushup',
+        safety: 'Mains placées juste sous les épaules, coudes glissant le long des côtes ; option sur les genoux disponible.',
+        steps: [
+          '<strong>Installation :</strong> En position de pompe (sur pieds ou sur genoux), place les mains à l’aplomb des épaules.',
+          '<strong>Départ :</strong> Corps parfaitement aligné, abdominaux et fessiers serrés.',
+          '<strong>Phase active :</strong> Fléchis les coudes vers l’arrière en les gardant frôlant les côtes jusqu’à amener la poitrine près du sol.',
+          '<strong>Retour contrôlé :</strong> Repousse fort dans les mains pour revenir bras tendus sans creuser le dos.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire pendant la poussée.'
+        ],
+        criteria: ['Mains sous les épaules (écartement réduit)', 'Coudes glissant près du buste', 'Alignement tête-bassin-pieds (ou genoux)', 'Descente contrôlée sans affaissement lombaire', 'Extension complète des bras']
+      },
+      {
+        id: 'br-7', zone: 'Bras · Biceps et Triceps', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Tractions en supination',
+        subtitle: 'Biceps & grand dorsal · Tirage vertical',
+        svg: 'pullup',
+        safety: 'Utiliser un élastique d’assistance ou un appui pied si nécessaire ; éviter tout balancement du corps.',
+        steps: [
+          '<strong>Installation :</strong> Saisis la barre fixe en supination (paumes tournées vers toi), mains écartées de la largeur des épaules.',
+          '<strong>Départ :</strong> Corps suspendu, jambes légèrement fléchies chevilles croisées, abdos gainés, épaules engagées.',
+          '<strong>Phase active :</strong> Tire le buste vers le haut en amenant les coudes vers les hanches jusqu’à passer le menton au-dessus de la barre.',
+          '<strong>Retour contrôlé :</strong> Redescends lentement en contrôlant l’ouverture des bras sans te laisser tomber.',
+          '<strong>Respiration :</strong> Expire en montant vers la barre, inspire à la descente.'
+        ],
+        criteria: ['Prise en supination largeur d’épaules', 'Corps gainé sans balancement des jambes', 'Menton amené au-dessus de la barre', 'Descente lente et contrôlée', 'Assistance élastique utilisée si nécessaire']
+      },
+      {
+        id: 'br-8', zone: 'Bras · Biceps et Triceps', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Dips sur barres adaptées',
+        subtitle: 'Triceps, épaules & bas des pectoraux',
+        svg: 'dips',
+        safety: 'Seulement avec amplitude maîtrisée (coudes à 90° max) et sous surveillance d’un partenaire.',
+        steps: [
+          '<strong>Installation :</strong> Place-toi entre les barres parallèles adaptées, mains fermement en appui, bras tendus.',
+          '<strong>Départ :</strong> Épaules basses loin des oreilles, buste droit, jambes fléchies ou croisées, tronc gainé.',
+          '<strong>Phase active :</strong> Fléchis les coudes vers l’arrière pour descendre lentement jusqu’à un angle de 90° maximum.',
+          '<strong>Retour contrôlé :</strong> Pousse puissamment sur les barres pour revenir en appui bras tendus.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire lors de la remontée.'
+        ],
+        criteria: ['Épaules abaissées avant et pendant le geste', 'Flexion des coudes limitée à 90° maximum', 'Coudes orientés vers l’arrière', 'Absence de balancement des jambes', 'Montée complète jusqu’à l’extension des bras']
+      },
+
+      // ===================== 3. DOS (8) =====================
+      {
+        id: 'do-1', zone: 'Dos', bodyRegion: 'Haut du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Tirage vertical à la machine',
+        subtitle: 'Grand dorsal & grand rond · Largeur du dos',
+        svg: 'lat-pulldown',
+        safety: 'Tirer impérativement devant la poitrine, JAMAIS derrière la nuque (risque cervical et d’épaule).',
+        steps: [
+          '<strong>Installation :</strong> Règle le boudin bloque-cuisses pour caler tes jambes, saisis la barre large en pronation.',
+          '<strong>Départ :</strong> Assis dos droit, poitrine sortie, bras tendus vers le haut sans décoller les épaules.',
+          '<strong>Phase active :</strong> Tire la barre devant toi jusqu’au haut de la poitrine en abaissant les épaules et en serrant les omoplates.',
+          '<strong>Retour contrôlé :</strong> Accompagne la remontée de la barre jusqu’à l’extension complète des bras.',
+          '<strong>Respiration :</strong> Expire en tirant la barre vers la poitrine, inspire à la remontée.'
+        ],
+        criteria: ['Tirage effectué devant la poitrine (jamais nuque)', 'Buste droit ou très légèrement incliné (sans élan)', 'Abaissement actif des épaules au début du tirage', 'Coudes dirigés vers le bas', 'Remontée contrôlée sans lâcher la charge']
+      },
+      {
+        id: 'do-2', zone: 'Dos', bodyRegion: 'Haut du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Rowing assis à la machine',
+        subtitle: 'Rhomboïdes, trapèzes moyens & grand dorsal',
+        svg: 'seated-row',
+        safety: 'Buste stable plaqué contre le coussin thoracique, omoplates rapprochées en fin de tirage.',
+        steps: [
+          '<strong>Installation :</strong> Règle la hauteur du siège et l’appui thoracique afin que les poignées soient à hauteur de poitrine.',
+          '<strong>Départ :</strong> Poitrine appuyée contre le coussin, pieds au sol, dos droit, bras tendus vers l’avant.',
+          '<strong>Phase active :</strong> Tire les poignées vers l’arrière en resserrant fortement les omoplates l’une contre l’autre.',
+          '<strong>Retour contrôlé :</strong> Ramène lentement les bras vers l’avant sans décoller la poitrine du support.',
+          '<strong>Respiration :</strong> Expire lors du tirage arrière, inspire au retour.'
+        ],
+        criteria: ['Poitrine en contact permanent avec l’appui', 'Épaules basses loin des oreilles', 'Rapprochement complet des omoplates', 'Poignets neutres dans l’axe des avant-bras', 'Retour freiné sans choc des plaques']
+      },
+      {
+        id: 'do-3', zone: 'Dos', bodyRegion: 'Haut du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Tirage horizontal à la poulie',
+        subtitle: 'Épaisseur du dos & posture',
+        svg: 'seated-row',
+        safety: 'Éviter tout arrondi lombaire : garde le dos droit et les genoux légèrement fléchis.',
+        steps: [
+          '<strong>Installation :</strong> Assis sur le banc face à la poulie basse, pieds calés sur les supports, genoux légèrement fléchis.',
+          '<strong>Départ :</strong> Saisis la poignée double, redresse le buste à la verticale, dos plat et poitrine ouverte.',
+          '<strong>Phase active :</strong> Tire la poignée vers le nombril en gardant les coudes près du corps et en serrant les omoplates.',
+          '<strong>Retour contrôlé :</strong> Tends les bras vers l’avant en gardant le dos fixe (ne te penche pas exagérément).',
+          '<strong>Respiration :</strong> Expire en tirant la poignée au nombril, inspire en tendant les bras.'
+        ],
+        criteria: ['Dos droit et lombaire verrouillé (zéro dos rond)', 'Genoux légèrement fléchis sur les appuis', 'Coudes frôlant les côtes lors du tirage', 'Omoplates resserrées en fin de mouvement', 'Buste vertical sans balancement avant-arrière']
+      },
+      {
+        id: 'do-4', zone: 'Dos', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Rowing unilatéral avec haltère',
+        subtitle: 'Grand dorsal · Tirage unilatéral sur banc',
+        svg: 'db-row',
+        safety: 'Appui stable sur le banc (main et genou) et dos strictement horizontal.',
+        steps: [
+          '<strong>Installation :</strong> Place un genou et la main du même côté en appui sur un banc plat, pied opposé ancré au sol.',
+          '<strong>Départ :</strong> Dos plat parallèle au sol, bras libre tenant l’haltère tendu vers le bas, épaule relâchée.',
+          '<strong>Phase active :</strong> Tire l’haltère vers la hanche en montant le coude le long du buste sans tourner les épaules.',
+          '<strong>Retour contrôlé :</strong> Redescends l’haltère lentement jusqu’à tendre le bras en gardant le dos immobile.',
+          '<strong>Respiration :</strong> Expire en montant l’haltère, inspire à la descente.'
+        ],
+        criteria: ['Trois appuis stables (main, genou, pied au sol)', 'Dos plat et parallèle au sol', 'Trajet de l’haltère vers la hanche (et non l’épaule)', 'Absence de rotation du buste', 'Descente lente et contrôlée']
+      },
+      {
+        id: 'do-5', zone: 'Dos', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Rowing buste penché avec barre',
+        subtitle: 'Chaîne postérieure supérieure & gainage lombaire',
+        svg: 'db-row',
+        safety: 'Dos neutre verrouillé, genoux fléchis et charge adaptée (ne jamais arrondir le dos).',
+        steps: [
+          '<strong>Installation :</strong> Pieds largeur bassin, genoux fléchis, penche le buste à 45° en poussant les fesses en arrière, dos plat.',
+          '<strong>Départ :</strong> Saisis la barre en pronation mains largeur d’épaules, bras tendus sous la poitrine.',
+          '<strong>Phase active :</strong> Tire la barre vers le bas du sternum/nombril en serrant les omoplates, coudes proches du corps.',
+          '<strong>Retour contrôlé :</strong> Redescends la barre lentement jusqu’à l’extension des bras en conservant l’angle du buste.',
+          '<strong>Respiration :</strong> Expire au tirage de la barre, inspire à la descente.'
+        ],
+        criteria: ['Dos plat verrouillé pendant toute la série', 'Angle d’inclinaison du buste constant', 'Barre tirée vers le bas des côtes / nombril', 'Nuque alignée avec la colonne (regard au sol devant)', 'Charge adaptée permettant zéro élan']
+      },
+      {
+        id: 'do-6', zone: 'Dos', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Tractions à la barre',
+        subtitle: 'Grand dorsal & trapèzes · Prise pronation',
+        svg: 'pullup',
+        safety: 'Utiliser une assistance (élastique ou partenaire) si besoin pour garder un mouvement complet et fluide.',
+        steps: [
+          '<strong>Installation :</strong> Saisis la barre fixe en pronation (paumes vers l’avant), mains un peu plus larges que les épaules.',
+          '<strong>Départ :</strong> Corps suspendu et gainé, jambes tendues ou croisées, abaisse les épaules avant de tirer.',
+          '<strong>Phase active :</strong> Tire la poitrine vers la barre en descendant les coudes vers le bas jusqu’au menton au-dessus.',
+          '<strong>Retour contrôlé :</strong> Redescends lentement jusqu’à l’extension complète des bras sans à-coup.',
+          '<strong>Respiration :</strong> Expire à la montée, inspire lors de la descente freinée.'
+        ],
+        criteria: ['Prise en pronation plus large que les épaules', 'Corps gainé sans coup de rein ni balancement', 'Menton amené au-dessus de la barre', 'Descente lente maîtrisée jusqu’en bas', 'Assistance adaptée au niveau de l’élève']
+      },
+      {
+        id: 'do-7', zone: 'Dos', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Tractions australiennes sous barre sécurisée',
+        subtitle: 'Rhomboïdes & grand dorsal · Tirage horizontal',
+        svg: 'australian-pullup',
+        safety: 'Vérifier que la barre est solidement fixée dans le rack et que le sens de traction plaque la barre contre les montants.',
+        steps: [
+          '<strong>Installation :</strong> Place-toi sous une barre fixe réglée à hauteur de taille, saisis-la en pronation largeur d’épaules.',
+          '<strong>Départ :</strong> Talons au sol, jambes tendues (ou fléchies pour faciliter), corps parfaitement aligné et gainé.',
+          '<strong>Phase active :</strong> Tire la poitrine jusqu’à toucher la barre en resserrant les omoplates et en gardant le corps rigide.',
+          '<strong>Retour contrôlé :</strong> Redescends lentement jusqu’à tendre les bras sans laisser tomber le bassin.',
+          '<strong>Respiration :</strong> Expire en tirant la poitrine vers la barre, inspire à la descente.'
+        ],
+        criteria: ['Barre fixée et sécurisée dans le bon sens d’appui', 'Corps aligné de la tête aux talons (gainage)', 'Poitrine amenée au contact de la barre', 'Omoplates serrées en haut du mouvement', 'Descente contrôlée sans relâchement']
+      },
+      {
+        id: 'do-8', zone: 'Dos', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Superman au sol',
+        subtitle: 'Érecteurs du rachis & chaîne postérieure',
+        svg: 'superman',
+        safety: 'Petite amplitude maîtrisée, sans forcer ni donner d’à-coup sur le bas du dos.',
+        steps: [
+          '<strong>Installation :</strong> Allongé à plat ventre sur un tapis, bras tendus devant toi, jambes tendues largeur bassin.',
+          '<strong>Départ :</strong> Front proche du tapis (nuque longue), fessiers et abdominaux légèrement engagés.',
+          '<strong>Phase active :</strong> Décolle simultanément de quelques centimètres la poitrine, les bras et les cuisses du tapis.',
+          '<strong>Maintien & Retour :</strong> Marque une pause d’une seconde en haut puis redescends doucement au sol.',
+          '<strong>Respiration :</strong> Expire en décollant le buste et les jambes, inspire au retour au sol.'
+        ],
+        criteria: ['Petite amplitude contrôlée (pas d’hyperextension)', 'Regard dirigé vers le tapis (nuque alignée)', 'Fessiers contractés pour protéger les lombaires', 'Mouvement lent sans à-coup', 'Respiration fluide']
+      },
+
+      // ===================== 4. TORSE · PECTORAUX (8) =====================
+      {
+        id: 'to-1', zone: 'Torse · Pectoraux', bodyRegion: 'Haut du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Écarté à la poulie vis-à-vis',
+        subtitle: 'Grand pectoral · Convergence',
+        svg: 'chest-fly-pulley',
+        safety: 'Mouvement lent, épaules basses et coudes légèrement fléchis pour protéger l’articulation scapulo-humérale.',
+        steps: [
+          '<strong>Installation :</strong> Règle les deux poulies à hauteur d’épaules ou un peu plus haut, saisis une poignée dans chaque main.',
+          '<strong>Départ :</strong> Avance d’un pas (pieds décalés pour l’équilibre), buste droit, bras ouverts sur les côtés coudes souples.',
+          '<strong>Phase active :</strong> Ramène les mains l’une vers l’autre devant la poitrine en dessinant un grand arc de cercle.',
+          '<strong>Retour contrôlé :</strong> Ouvre lentement les bras jusqu’à aligner les coudes avec le buste sans aller trop loin en arrière.',
+          '<strong>Respiration :</strong> Expire en resserrant les mains devant soi, inspire à l’ouverture.'
+        ],
+        criteria: ['Appui décalé stable au sol', 'Épaules basses loin des oreilles', 'Coudes légèrement fléchis et angle fixe', 'Amplitude arrière arrêtée dans le plan du buste', 'Contrôle lent sur tout le trajet']
+      },
+      {
+        id: 'to-2', zone: 'Torse · Pectoraux', bodyRegion: 'Haut du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Développé à la poulie debout',
+        subtitle: 'Pectoraux & triceps · Poussée horizontale debout',
+        svg: 'chest-fly-pulley',
+        safety: 'Position des pieds décalée (fente légère) et tronc gainé pour résister au rappel de la poulie.',
+        steps: [
+          '<strong>Installation :</strong> Règle les poulies à hauteur de poitrine, tourne le dos à la machine et saisis les poignées.',
+          '<strong>Départ :</strong> Pieds en fente avant-arrière, tronc gainé, mains à hauteur des pectoraux, coudes à 45° du buste.',
+          '<strong>Phase active :</strong> Pousse les poignées droit devant toi jusqu’à l’extension des bras en contractant les pectoraux.',
+          '<strong>Retour contrôlé :</strong> Ramène lentement les mains au niveau de la poitrine sans laisser les coudes reculer excessivement.',
+          '<strong>Respiration :</strong> Expire lors de la poussée avant, inspire au retour.'
+        ],
+        criteria: ['Position des pieds décalée pour la stabilité', 'Abdominaux contractés (pas de cambrure)', 'Coudes à 45° du buste', 'Poussée symétrique devant la poitrine', 'Retour contrôlé sans à-coup']
+      },
+      {
+        id: 'to-3', zone: 'Torse · Pectoraux', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Développé couché à la barre',
+        subtitle: 'Grand pectoral, deltoïde antérieur & triceps',
+        svg: 'bench-press',
+        safety: 'PAREUR ET BUTÉES (STOP-DISQUES) OBLIGATOIRES. Pieds à plat au sol, ne jamais rebondir la barre sur la poitrine.',
+        steps: [
+          '<strong>Installation :</strong> Allongé sur le banc, yeux sous la barre, pieds ancrés au sol, omoplates serrées, pareur en place.',
+          '<strong>Départ :</strong> Saisis la barre un peu plus large que les épaules (pouces verrouillés), décroche-la bras tendus au-dessus du torse.',
+          '<strong>Phase active (descente) :</strong> Descends la barre lentement jusqu’au bas des pectoraux en gardant les coudes à 45° du buste.',
+          '<strong>Phase active (poussée) :</strong> Repousse la barre verticalement jusqu’à l’extension complète sans décoller les fesses.',
+          '<strong>Respiration :</strong> Inspire à la descente de la barre, expire en poussant.'
+        ],
+        criteria: ['Présence obligatoire d’un pareur et des stop-disques', 'Pieds à plat au sol et fesses collées au banc', 'Coudes à 45° du buste (non écartés à 90°)', 'Descente contrôlée jusqu’au contact léger du torse', 'Poignets droits et prise verrouillée avec les pouces']
+      },
+      {
+        id: 'to-4', zone: 'Torse · Pectoraux', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Développé couché avec haltères',
+        subtitle: 'Pectoraux & stabilisation unilatérale',
+        svg: 'bench-press',
+        safety: 'Contrôler la descente des haltères jusqu’à hauteur de poitrine et les poser prudemment en fin de série.',
+        steps: [
+          '<strong>Installation :</strong> Assis sur le banc haltères sur les cuisses, allonge-toi en amenant les haltères de chaque côté de la poitrine.',
+          '<strong>Départ :</strong> Pieds à plat au sol, omoplates serrées contre le banc, avant-bras verticaux.',
+          '<strong>Phase active (poussée) :</strong> Pousse les deux haltères vers le plafond jusqu’à les rapprocher au-dessus du torse.',
+          '<strong>Phase active (descente) :</strong> Redescends lentement les haltères jusqu’à hauteur de poitrine, coudes à 45°.',
+          '<strong>Respiration :</strong> Expire en poussant les haltères vers le haut, inspire à la descente.'
+        ],
+        criteria: ['Pieds stables au sol, dos calé sur le banc', 'Avant-bras verticaux sous les haltères', 'Coudes à 45° du buste', 'Descente lente et symétrique', 'Rangement sécurisé des haltères en fin de série']
+      },
+      {
+        id: 'to-5', zone: 'Torse · Pectoraux', bodyRegion: 'Haut du corps', equipment: 'Charges non guidées',
+        name: 'Écartés avec haltères sur banc',
+        subtitle: 'Grand pectoral · Étirement contrôlé',
+        svg: 'chest-fly-pulley',
+        safety: 'Amplitude modérée : arrête la descente dès que les coudes arrivent au niveau du banc.',
+        steps: [
+          '<strong>Installation :</strong> Allongé sur un banc plat, pieds au sol, un haltère léger dans chaque main bras tendus au-dessus de la poitrine.',
+          '<strong>Départ :</strong> Paumes face à face, coudes légèrement fléchis et verrouillés dans cet angle.',
+          '<strong>Phase active (ouverture) :</strong> Ouvre les bras en arc de cercle jusqu’à ce que les coudes soient à hauteur du banc.',
+          '<strong>Phase active (fermeture) :</strong> Remonte les haltères sur la même trajectoire courbe comme pour enlacer un arbre.',
+          '<strong>Respiration :</strong> Inspire lors de l’ouverture des bras, expire en remontant.'
+        ],
+        criteria: ['Coudes légèrement fléchis et angle constant', 'Descente arrêtée au niveau du plan du banc', 'Charge légère parfaitement maîtrisée', 'Omoplates serrées contre le banc', 'Mouvement lent sans à-coup en bas']
+      },
+      {
+        id: 'to-6', zone: 'Torse · Pectoraux', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Pompes classiques',
+        subtitle: 'Pectoraux, deltoïdes antérieurs & gainage',
+        svg: 'pushup',
+        safety: 'Alignement strict tête-bassin-pieds : serre les fessiers et les abdominaux pour ne pas creuser le dos.',
+        steps: [
+          '<strong>Installation :</strong> Mains au sol légèrement plus larges que les épaules, appui sur les pointes de pieds.',
+          '<strong>Départ :</strong> Corps rigide aligné des épaules aux talons, regard dirigé vers le sol entre les mains.',
+          '<strong>Phase active (descente) :</strong> Fléchis les coudes à 45° du buste jusqu’à amener la poitrine à quelques centimètres du sol.',
+          '<strong>Phase active (poussée) :</strong> Repousse fort dans le sol jusqu’à tendre complètement les bras.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire pendant la poussée.'
+        ],
+        criteria: ['Alignement tête-bassin-pieds maintenu', 'Coudes orientés à 45° du buste', 'Poitrine descendue près du sol', 'Zéro cambrure lombaire', 'Extension complète des bras en haut']
+      },
+      {
+        id: 'to-7', zone: 'Torse · Pectoraux', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Pompes sur genoux',
+        subtitle: 'Variante facilitée · Maîtrise du gainage et de l’amplitude',
+        svg: 'pushup-knees',
+        safety: 'Aligner épaules, bassin et genoux (ne pas laisser les fesses en arrière à quatre pattes).',
+        steps: [
+          '<strong>Installation :</strong> Genoux au sol sur un tapis, mains écartées un peu plus large que les épaules.',
+          '<strong>Départ :</strong> Avance le bassin pour aligner genoux, hanches et épaules en une ligne droite inclinée.',
+          '<strong>Phase active (descente) :</strong> Fléchis les coudes à 45° du buste jusqu’à approcher la poitrine du sol.',
+          '<strong>Phase active (poussée) :</strong> Repousse le sol pour revenir en position haute bras tendus.',
+          '<strong>Respiration :</strong> Inspire en descendant, expire en remontant.'
+        ],
+        criteria: ['Alignement épaules-bassin-genoux (pas de fesses en arrière)', 'Coudes à 45° du buste', 'Amplitude complète jusqu’à frôler le sol', 'Abdominaux gainés', 'Rythme régulier et contrôlé']
+      },
+      {
+        id: 'to-8', zone: 'Torse · Pectoraux', bodyRegion: 'Haut du corps', equipment: 'Poids de corps',
+        name: 'Pompes inclinées sur support stable',
+        subtitle: 'Progression modulable · Poussée inclinée',
+        svg: 'pushup-incline',
+        safety: 'Vérifier que le support (banc ou box) est parfaitement stable et calé avant de prendre appui.',
+        steps: [
+          '<strong>Installation :</strong> Place les mains largeur d’épaules sur le rebord d’un banc ou d’une box stable, recule les pieds.',
+          '<strong>Départ :</strong> Corps aligné de la tête aux talons, abdos et fessiers contractés.',
+          '<strong>Phase active (descente) :</strong> Fléchis les coudes à 45° pour amener le bas de la poitrine contre le rebord du support.',
+          '<strong>Phase active (poussée) :</strong> Repousse le support jusqu’à l’extension complète des bras.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire à la poussée.'
+        ],
+        criteria: ['Support parfaitement stable et non glissant', 'Hauteur ajustée au niveau de l’élève', 'Corps aligné des épaules aux talons', 'Poitrine amenée au contact du support', 'Coudes à 45° du buste']
+      },
+
+      // ===================== 5. CUISSES ET MOLLETS (10) =====================
+      {
+        id: 'cu-1', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Presse à cuisses',
+        subtitle: 'Quadriceps & fessiers · Poussée guidée',
+        svg: 'leg-press',
+        safety: 'Ne jamais décoller le bassin du siège en bas et ne jamais verrouiller (hyperétendre) les genoux en haut.',
+        steps: [
+          '<strong>Installation :</strong> Assieds-toi dos et bassin bien plaqués, place les pieds largeur bassin au milieu du plateau.',
+          '<strong>Départ :</strong> Déverrouille les sécurités latérales de la machine, genoux alignés avec les pointes de pieds.',
+          '<strong>Phase active (descente) :</strong> Fléchis les genoux pour ramener le plateau jusqu’à un angle de 90° sans décoller le bas du dos.',
+          '<strong>Phase active (poussée) :</strong> Pousse dans les talons pour repousser la charge en gardant une légère flexion des genoux en haut.',
+          '<strong>Respiration :</strong> Inspire à la descente du plateau, expire en poussant.'
+        ],
+        criteria: ['Bassin et bas du dos collés au dossier en permanence', 'Genoux alignés dans l’axe des pieds (pas vers l’intérieur)', 'Absence de verrouillage complet des genoux en fin de poussée', 'Talons entièrement en contact avec le plateau', 'Sécurités réenclenchées avant de sortir']
+      },
+      {
+        id: 'cu-2', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Leg extension',
+        subtitle: 'Quadriceps · Isolation assise',
+        svg: 'leg-extension',
+        safety: 'Aligner l’axe de rotation du genou avec l’axe mécanique de la machine ; éviter les charges excessives.',
+        steps: [
+          '<strong>Installation :</strong> Règle le dossier pour que le creux des genoux touche le bord du siège (axe aligné) et le manchon sur les chevilles.',
+          '<strong>Départ :</strong> Dos plaqué au dossier, mains tenant les poignées latérales, pointes de pieds relevées vers soi.',
+          '<strong>Phase active :</strong> Tends les jambes devant toi jusqu’à l’horizontale en contractant les quadriceps.',
+          '<strong>Retour contrôlé :</strong> Redescends lentement la charge jusqu’à 90° sans laisser tomber les poids.',
+          '<strong>Respiration :</strong> Expire en tendant les jambes, inspire à la descente.'
+        ],
+        criteria: ['Axe du genou aligné avec le pivot de la machine', 'Manchon placé au-dessus de la cheville (pas sur le pied)', 'Bassin plaqué au siège pendant tout l’effort', 'Montée fluide sans coup de pied brutal', 'Descente freinée sans choc des plaques']
+      },
+      {
+        id: 'cu-3', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Leg curl assis ou allongé',
+        subtitle: 'Ischio-jambiers · Flexion de genou',
+        svg: 'leg-curl',
+        safety: 'Ajuster le manchon juste au-dessus des talons et garder le bassin plaqué contre le coussin.',
+        steps: [
+          '<strong>Installation :</strong> Règle le dossier/coussin et place l’arrière des chevilles contre le boudin (axe genou aligné).',
+          '<strong>Départ :</strong> Jambes presque tendues, buste ou bassin fermement maintenu contre le support.',
+          '<strong>Phase active :</strong> Fléchis les genoux pour ramener les talons vers les fessiers de façon contrôlée.',
+          '<strong>Retour contrôlé :</strong> Accompagne le retour des jambes jusqu’à la position de départ sans relâcher brutalement.',
+          '<strong>Respiration :</strong> Expire en fléchissant les jambes, inspire au retour.'
+        ],
+        criteria: ['Axe du genou aligné avec le pivot de l’appareil', 'Boudin positionné sur le bas du mollet / tendon d’Achille', 'Bassin immobile plaqué au banc', 'Flexion complète et maîtrisée', 'Retour freiné sans claquer les plaques']
+      },
+      {
+        id: 'cu-4', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Charges non guidées',
+        name: 'Squat avec haltère tenu contre le torse',
+        subtitle: 'Goblet Squat · Quadriceps, fessiers & gainage postural',
+        svg: 'squat',
+        safety: 'Pieds ancrés au sol, dos neutre : tiens l’haltère collé contre le sternum pour redresser le buste.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds légèrement plus larges que les épaules, tiens un haltère verticalement contre ta poitrine à deux mains.',
+          '<strong>Départ :</strong> Coudes pointés vers le bas, poitrine ouverte, abdominaux gainés, regard horizontal.',
+          '<strong>Phase active (descente) :</strong> Pousse les hanches en arrière et fléchis les genoux pour descendre cuisses parallèles au sol.',
+          '<strong>Phase active (remontée) :</strong> Pousse fort dans toute la plante des pieds pour remonter dos droit.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire en remontant.'
+        ],
+        criteria: ['Haltère maintenu collé contre le haut du torse', 'Dos neutre et poitrine redressée', 'Genoux ouverts dans l’axe des pointes de pieds', 'Talons ancrés au sol en bas du squat', 'Amplitude complète maîtrisée']
+      },
+      {
+        id: 'cu-5', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Charges non guidées',
+        name: 'Fentes avec haltères',
+        subtitle: 'Quadriceps, fessiers & stabilité unipodale',
+        svg: 'lunge',
+        safety: 'Genou avant dans l’axe du pied (jamais rentré vers l’intérieur) et buste vertical.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds largeur bassin, un haltère dans chaque main bras tendus le long du corps.',
+          '<strong>Départ :</strong> Épaules basses, omoplates fixées, regard horizontal, abdominaux serrés.',
+          '<strong>Phase active (descente) :</strong> Fais un grand pas en avant et fléchis les deux genoux à 90° sans toucher le sol avec le genou arrière.',
+          '<strong>Phase active (retour) :</strong> Pousse sur le talon de la jambe avant pour revenir en position debout.',
+          '<strong>Respiration :</strong> Inspire en descendant en fente, expire en repoussant vers le haut.'
+        ],
+        criteria: ['Grand pas permettant un angle de 90° aux deux genoux', 'Genou avant stable dans l’axe du pied', 'Buste droit sans basculer vers l’avant', 'Genou arrière frôlant le sol sans choc', 'Bras fixes le long du corps sans balancer les haltères']
+      },
+      {
+        id: 'cu-6', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Charges non guidées',
+        name: 'Montées sur pointes avec haltères',
+        subtitle: 'Mollets (triceps sural) · Extension de cheville',
+        svg: 'calf-raise',
+        safety: 'Appui stable, mouvement complet et lent sans rebondir en bas.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds largeur bassin (au sol ou avant-pieds sur une cale stable), haltères en main.',
+          '<strong>Départ :</strong> Jambes tendues (genoux déverrouillés), buste droit et gainé.',
+          '<strong>Phase active :</strong> Monte le plus haut possible sur la pointe des pieds en contractant fort les mollets.',
+          '<strong>Retour contrôlé :</strong> Redescends lentement les talons jusqu’au sol (ou léger étirement sur cale) avec une pause d’une seconde.',
+          '<strong>Respiration :</strong> Expire en montant sur pointes, inspire à la descente.'
+        ],
+        criteria: ['Appui stable et équilibré', 'Amplitude maximale vers le haut sur l’avant-pied', 'Temps d’arrêt en haut et en bas (zéro rebond)', 'Chevilles alignées (ne pas basculer sur l’extérieur)', 'Corps gainé et vertical']
+      },
+      {
+        id: 'cu-7', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Poids de corps',
+        name: 'Squats',
+        subtitle: 'Quadriceps & fessiers · Mouvement fondamental',
+        svg: 'squat',
+        safety: 'Amplitude adaptée à sa mobilité de cheville et de hanche en conservant le dos neutre.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds largeur d’épaules, pointes légèrement ouvertes vers l’extérieur.',
+          '<strong>Départ :</strong> Bras tendus devant toi pour l’équilibre, buste droit, regard horizontal.',
+          '<strong>Phase active (descente) :</strong> Pousse les fesses en arrière puis fléchis les genoux jusqu’à l’horizontale des cuisses.',
+          '<strong>Phase active (remontée) :</strong> Pousse dans les talons et le milieu du pied pour revenir debout jambes tendues.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire à la remontée.'
+        ],
+        criteria: ['Talons constamment en contact avec le sol', 'Genoux dans l’axe des pieds', 'Dos plat sans arrondi lombaire en bas', 'Amplitude adaptée et régulière', 'Extension complète en haut']
+      },
+      {
+        id: 'cu-8', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Poids de corps',
+        name: 'Fentes avant',
+        subtitle: 'Quadriceps, fessiers & équilibre dynamique',
+        svg: 'lunge',
+        safety: 'Contrôler l’équilibre en gardant l’écartement largeur de bassin (ne pas marcher sur une ligne).',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds écartés de la largeur du bassin, mains sur les hanches ou devant soi.',
+          '<strong>Départ :</strong> Buste droit, épaules basses, sangle abdominale gainée.',
+          '<strong>Phase active (descente) :</strong> Fais un grand pas en avant et fléchis les deux jambes à 90°.',
+          '<strong>Phase active (retour) :</strong> Pousse fort sur le pied avant pour revenir en position de départ, puis alterne.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire lors de la poussée de retour.'
+        ],
+        criteria: ['Largeur du bassin conservée entre les deux pieds', 'Deux genoux fléchis à 90°', 'Genou arrière frôlant le sol sans le heurter', 'Buste droit et regard horizontal', 'Stabilité du genou avant']
+      },
+      {
+        id: 'cu-9', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Poids de corps',
+        name: 'Chaise contre le mur',
+        subtitle: 'Quadriceps · Contraction isométrique',
+        svg: 'wall-sit',
+        safety: 'Genoux alignés à 90° au-dessus des chevilles, dos entièrement plaqué contre le mur.',
+        steps: [
+          '<strong>Installation :</strong> Dos contre un mur lisse, avance les pieds de deux pas, écartés largeur bassin.',
+          '<strong>Départ :</strong> Glisse le dos le long du mur jusqu’à obtenir un angle de 90° aux genoux et aux hanches.',
+          '<strong>Phase active (maintien) :</strong> Maintiens la position immobile, mains le long du corps ou sur les côtés (jamais posées sur les cuisses).',
+          '<strong>Sortie :</strong> Pousse dans les talons pour remonter le long du mur ou pose les mains au sol pour sortir en sécurité.',
+          '<strong>Respiration :</strong> Respire profondément et régulièrement sans bloquer.'
+        ],
+        criteria: ['Cuisses parallèles au sol (angle de 90°)', 'Genoux à l’aplomb des chevilles dans l’axe des pieds', 'Dos et tête plaqués contre le mur', 'Mains décollées des cuisses (aucun appui des bras)', 'Respiration calme et régulière']
+      },
+      {
+        id: 'cu-10', zone: 'Cuisses et Mollets', bodyRegion: 'Bas du corps', equipment: 'Poids de corps',
+        name: 'Extensions de mollets debout',
+        subtitle: 'Mollets · Contrôle moteur et équilibre',
+        svg: 'calf-raise',
+        safety: 'Monter et redescendre lentement en maîtrisant l’équilibre (appui léger possible contre un mur).',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds largeur bassin, mains sur les hanches (ou doigts posés sur un support pour l’équilibre).',
+          '<strong>Départ :</strong> Corps aligné, genoux tendus sans crispation, abdos gainés.',
+          '<strong>Phase active :</strong> Élève-toi lentement sur la pointe des pieds le plus haut possible.',
+          '<strong>Retour contrôlé :</strong> Redescends les talons au sol en freinant le mouvement sur 2 à 3 secondes.',
+          '<strong>Respiration :</strong> Expire à la montée, inspire à la descente.'
+        ],
+        criteria: ['Montée lente et complète sur pointes', 'Descente freinée sans se laisser tomber', 'Alignement des chevilles et genoux', 'Buste droit sans se pencher en avant', 'Rythme régulier']
+      },
+
+      // ===================== 6. FESSIERS (9) =====================
+      {
+        id: 'fe-1', zone: 'Fessiers', bodyRegion: 'Bas du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Presse à cuisses, pieds positionnés haut',
+        subtitle: 'Grand fessier & ischio-jambiers · Presse guidée',
+        svg: 'leg-press',
+        safety: 'Seulement si le réglage et la morphologie le permettent : le bas du dos ne doit jamais décoller du siège.',
+        steps: [
+          '<strong>Installation :</strong> Place les pieds haut sur le plateau, écartés largeur d’épaules, bassin et lombaires plaqués au siège.',
+          '<strong>Départ :</strong> Déverrouille les sécurités latérales, genoux dans l’axe des pointes de pieds.',
+          '<strong>Phase active (descente) :</strong> Fléchis les genoux en contrôlant la charge tant que le bassin reste parfaitement collé au dossier.',
+          '<strong>Phase active (poussée) :</strong> Pousse fort dans les talons pour remonter sans verrouiller les genoux.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire pendant la poussée.'
+        ],
+        criteria: ['Pieds placés haut sur le plateau, talons ancrés', 'Bassin et bas du dos immobiles contre le dossier', 'Amplitude adaptée à la souplesse de hanche', 'Genoux dans l’axe des pieds', 'Absence de verrouillage des genoux en haut']
+      },
+      {
+        id: 'fe-2', zone: 'Fessiers', bodyRegion: 'Bas du corps', equipment: 'Machines guidées / Poulies',
+        name: 'Extension de hanche à la poulie basse',
+        subtitle: 'Grand fessier · Isolation à la poulie',
+        svg: 'pulley-lat-raise',
+        safety: 'Utiliser uniquement une sangle de cheville adaptée et bien fixée ; ne pas cambrer le bas du dos.',
+        steps: [
+          '<strong>Installation :</strong> Attache solidement la sangle à ta cheville, relie-la à la poulie basse et tiens-toi face au montant.',
+          '<strong>Départ :</strong> Mains en appui sur le montant de la poulie, buste légèrement penché, tronc gainé, jambe d’appui souple.',
+          '<strong>Phase active :</strong> Tire la jambe tendue (ou genou très légèrement fléchi) vers l’arrière en contractant le fessier.',
+          '<strong>Retour contrôlé :</strong> Ramène lentement le pied à côté de la jambe d’appui sans donner d’élan.',
+          '<strong>Respiration :</strong> Expire lors de l’extension de la jambe vers l’arrière, inspire au retour.'
+        ],
+        criteria: ['Sangle de cheville vérifiée et bien attachée', 'Bassin fixe sans rotation ni bascule', 'Bas du dos gainé (pas d’hypercambrure)', 'Mouvement initié par le fessier sans élan', 'Retour lent et contrôlé']
+      },
+      {
+        id: 'fe-3', zone: 'Fessiers', bodyRegion: 'Bas du corps', equipment: 'Charges non guidées',
+        name: 'Hip thrust avec barre et protection',
+        subtitle: 'Grand fessier · Extension de hanche chargée',
+        svg: 'hip-thrust',
+        safety: 'Banc stable calé contre un mur ou support fixe, manchon de protection obligatoire sur la barre, bassin contrôlé.',
+        steps: [
+          '<strong>Installation :</strong> Assieds-toi au sol dos contre un banc stable, place la barre munie d’une mousse sur le pli des hanches.',
+          '<strong>Départ :</strong> Pointe des omoplates appuyée sur le rebord du banc, pieds à plat largeur bassin, tibias verticaux en haut.',
+          '<strong>Phase active (montée) :</strong> Pousse dans les talons pour monter le bassin jusqu’à aligner épaules, hanches et genoux.',
+          '<strong>Phase active (descente) :</strong> Redescends le bassin de façon contrôlée sans cambrer le dos, regard vers l’avant.',
+          '<strong>Respiration :</strong> Expire en montant le bassin et contractant les fessiers, inspire à la descente.'
+        ],
+        criteria: ['Banc calé et protection mousse placée sur la barre', 'Tibias verticaux (genoux à 90°) en position haute', 'Alignement horizontal épaules-hanches-genoux en haut', 'Regard vers l’avant (menton rentré, pas de tête en arrière)', 'Descente contrôlée sans rebond au sol']
+      },
+      {
+        id: 'fe-4', zone: 'Fessiers', bodyRegion: 'Bas du corps', equipment: 'Charges non guidées',
+        name: 'Soulevé de terre roumain avec haltères',
+        subtitle: 'Ischio-jambiers & grand fessier · Charnière de hanche',
+        svg: 'rdl',
+        safety: 'Charnière de hanche pure avec dos strictement neutre : les haltères glissent le long des cuisses.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds largeur bassin, un haltère dans chaque main devant les cuisses.',
+          '<strong>Départ :</strong> Genoux légèrement fléchis (angle fixe), omoplates serrées, dos plat et gainé.',
+          '<strong>Phase active (descente) :</strong> Pousse les fesses loin en arrière pour incliner le buste en gardant les haltères collés aux jambes.',
+          '<strong>Phase active (remontée) :</strong> Dès que tu sens l’étirement arrière des cuisses (mi-tibias), contracte les fessiers pour te redresser.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire en remontant le buste.'
+        ],
+        criteria: ['Dos plat verrouillé sur toute l’amplitude', 'Recul des fesses (charnière de hanche) et non flexion de squat', 'Haltères maintenus tout près des cuisses/tibias', 'Genoux légèrement fléchis à angle constant', 'Nuque alignée avec le dos']
+      },
+      {
+        id: 'fe-5', zone: 'Fessiers', bodyRegion: 'Bas du corps', equipment: 'Charges non guidées',
+        name: 'Fentes arrière avec haltères',
+        subtitle: 'Grand fessier & quadriceps · Contrôle postural',
+        svg: 'lunge',
+        safety: 'Buste stable, genou avant au-dessus de la cheville et retour maîtrisé.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds largeur bassin, un haltère dans chaque main le long du corps.',
+          '<strong>Départ :</strong> Buste droit, abdominaux serrés, regard horizontal.',
+          '<strong>Phase active (recul) :</strong> Fais un grand pas en arrière et fléchis les deux genoux à 90° en gardant le tibia avant vertical.',
+          '<strong>Phase active (retour) :</strong> Pousse fort dans le talon de la jambe avant pour ramener le pied arrière à côté du pied avant.',
+          '<strong>Respiration :</strong> Inspire en reculant le pied, expire en remontant.'
+        ],
+        criteria: ['Tibia avant quasi vertical en position basse', 'Buste stable sans balancer les haltères', 'Deux genoux à 90°, genou arrière frôlant le sol', 'Poussée initiée par le talon avant', 'Écartement largeur de bassin conservé']
+      },
+      {
+        id: 'fe-6', zone: 'Fessiers', bodyRegion: 'Bas du corps', equipment: 'Poids de corps',
+        name: 'Pont fessier au sol',
+        subtitle: 'Grand fessier · Extension de hanche au sol',
+        svg: 'glute-bridge',
+        safety: 'Ne pas hypercambrer en haut : arrête la montée dès que les cuisses et le buste sont alignés.',
+        steps: [
+          '<strong>Installation :</strong> Allongé sur le dos sur un tapis, genoux fléchis, pieds à plat largeur bassin près des fessiers.',
+          '<strong>Départ :</strong> Bras le long du corps paumes au sol, abdominaux engagés, bas du dos neutre.',
+          '<strong>Phase active (montée) :</strong> Pousse dans les talons pour décoller le bassin jusqu’à aligner genoux, hanches et épaules.',
+          '<strong>Phase active (descente) :</strong> Redescends lentement le bassin jusqu’à frôler le tapis avant de repartir.',
+          '<strong>Respiration :</strong> Expire en montant le bassin, inspire à la descente.'
+        ],
+        criteria: ['Poussée dans les talons', 'Alignement genoux-hanches-épaules sans hypercambrure', 'Contraction volontaire des fessiers en haut', 'Genoux stables dans l’axe des pieds', 'Descente lente et contrôlée']
+      },
+      {
+        id: 'fe-7', zone: 'Fessiers', bodyRegion: 'Bas du corps', equipment: 'Poids de corps',
+        name: 'Pont fessier sur une jambe',
+        subtitle: 'Grand fessier & stabilité du bassin · Unilatéral',
+        svg: 'glute-bridge',
+        safety: 'Garder les deux crêtes du bassin parfaitement horizontales (la hanche libre ne doit pas chuter).',
+        steps: [
+          '<strong>Installation :</strong> Allongé sur le dos, un pied ancré au sol près du fessier, l’autre jambe tendue dans le prolongement de la cuisse.',
+          '<strong>Départ :</strong> Bras au sol pour stabiliser, sangle abdominale engagée.',
+          '<strong>Phase active (montée) :</strong> Pousse sur le talon d’appui pour lever le bassin en gardant les deux hanches à la même hauteur.',
+          '<strong>Phase active (descente) :</strong> Redescends le bassin de façon contrôlée sans basculer sur le côté.',
+          '<strong>Respiration :</strong> Expire à la montée du bassin, inspire à la descente.'
+        ],
+        criteria: ['Bassin horizontal (zéro bascule latérale)', 'Poussée dans le talon de la jambe au sol', 'Alignement épaule-hanche-genou en haut', 'Pas d’hypercambrure lombaire', 'Même nombre de répétitions à droite et à gauche']
+      },
+      {
+        id: 'fe-8', zone: 'Fessiers', bodyRegion: 'Bas du corps', equipment: 'Poids de corps',
+        name: 'Squat sumo',
+        subtitle: 'Fessiers & adducteurs · Écartement large',
+        svg: 'squat',
+        safety: 'Genoux ouverts dans l’axe des pointes de pieds : ne jamais les laisser rentrer vers l’intérieur.',
+        steps: [
+          '<strong>Installation :</strong> Debout, pieds très écartés (1,5× largeur d’épaules), pointes de pieds tournées à 45° vers l’extérieur.',
+          '<strong>Départ :</strong> Buste droit, mains jointes devant la poitrine, abdominaux gainés.',
+          '<strong>Phase active (descente) :</strong> Descends le bassin verticalement entre les jambes en poussant les genoux vers l’extérieur.',
+          '<strong>Phase active (remontée) :</strong> Pousse dans les talons pour remonter en serrant les fessiers.',
+          '<strong>Respiration :</strong> Inspire à la descente, expire à la remontée.'
+        ],
+        criteria: ['Pieds largement écartés et pointes à 45°', 'Genoux alignés au-dessus des pointes de pieds', 'Buste redressé (moins penché qu’un squat classique)', 'Talons ancrés au sol', 'Contraction des fessiers en fin de remontée']
+      },
+      {
+        id: 'fe-9', zone: 'Fessiers', bodyRegion: 'Bas du corps', equipment: 'Poids de corps',
+        name: 'Donkey kicks au sol',
+        subtitle: 'Grand fessier · Extension de hanche en quadrupédie',
+        svg: 'donkey-kick',
+        safety: 'Aucun mouvement lombaire : verrouille les abdominaux pour ne pas creuser le dos quand la jambe monte.',
+        steps: [
+          '<strong>Installation :</strong> À quatre pattes sur un tapis, mains sous les épaules, genoux sous les hanches.',
+          '<strong>Départ :</strong> Dos plat, regard vers le tapis, abdominaux contractés.',
+          '<strong>Phase active :</strong> Garde le genou fléchi à 90° et pousse la plante du pied vers le plafond jusqu’à aligner la cuisse avec le buste.',
+          '<strong>Retour contrôlé :</strong> Ramène lentement le genou près du sol sans le reposer complètement.',
+          '<strong>Respiration :</strong> Expire en poussant le talon vers le plafond, inspire au retour.'
+        ],
+        criteria: ['Dos plat immobile (aucune cambrure lombaire)', 'Angle du genou maintenu à 90° (pied flex)', 'Bassin parallèle au sol sans ouverture de hanche', 'Amplitude arrêtée à l’horizontale du buste', 'Mouvement lent et contrôlé']
+      },
+
+      // ===================== 7. ABDOMEN · GAINAGE (9) =====================
+      {
+        id: 'ab-1', zone: 'Abdomen · Gainage', bodyRegion: 'Tronc', equipment: 'Machines guidées / Poulies',
+        name: 'Crunch à la poulie haute',
+        subtitle: 'Grand droit de l’abdomen · Flexion contrôlée du tronc',
+        svg: 'cable-crunch',
+        safety: 'Enrouler le tronc en contractant les abdominaux sans tirer avec les bras ni pousser les fesses en arrière.',
+        steps: [
+          '<strong>Installation :</strong> À genoux face à la poulie haute, saisis la corde et place les mains de chaque côté du front/des tempes.',
+          '<strong>Départ :</strong> Hanches fixes à la verticale des genoux, dos légèrement arrondi en haut, mains verrouillées près de la tête.',
+          '<strong>Phase active :</strong> Enroule la colonne vertébrale pour rapprocher les côtes du bassin (coudes vers les cuisses).',
+          '<strong>Retour contrôlé :</strong> Déroule lentement le haut du dos jusqu’à la position de départ sans cambrer.',
+          '<strong>Respiration :</strong> Expire profondément pendant l’enroulement, inspire au retour.'
+        ],
+        criteria: ['Bras et mains immobiles près de la tête', 'Hanches fixes (ne pas s’asseoir sur les talons)', 'Enroulement vertébral progressif du haut du tronc', 'Charge modérée permettant de sentir les abdos', 'Retour freiné sans lâcher la charge']
+      },
+      {
+        id: 'ab-2', zone: 'Abdomen · Gainage', bodyRegion: 'Tronc', equipment: 'Machines guidées / Poulies',
+        name: 'Anti-rotation à la poulie (Pallof press)',
+        subtitle: 'Obliques & transverse · Gainage anti-rotation debout',
+        svg: 'pallof-press',
+        safety: 'Résister à la rotation imposée par la poulie avec une charge légère et le bassin verrouillé.',
+        steps: [
+          '<strong>Installation :</strong> Règle la poulie à hauteur du sternum, place-toi de profil et saisis la poignée à deux mains contre la poitrine.',
+          '<strong>Départ :</strong> Écarte-toi d’un pas pour mettre le câble en tension, pieds largeur d’épaules, genoux souples.',
+          '<strong>Phase active :</strong> Pousse les mains droit devant le sternum jusqu’à tendre les bras en empêchant le buste de tourner vers la poulie.',
+          '<strong>Retour contrôlé :</strong> Maintiens 2 secondes bras tendus puis ramène lentement les mains contre la poitrine.',
+          '<strong>Respiration :</strong> Expire en poussant les bras devant soi, inspire au retour.'
+        ],
+        criteria: ['Charge légère permettant zéro rotation des épaules', 'Mains poussées strictement dans l’axe du sternum', 'Bassin et genoux verrouillés face à l’avant', 'Épaules basses loin des oreilles', 'Travail symétrique côté droit et côté gauche']
+      },
+      {
+        id: 'ab-3', zone: 'Abdomen · Gainage', bodyRegion: 'Tronc', equipment: 'Charges non guidées',
+        name: 'Marche du fermier avec haltères',
+        subtitle: 'Gainage global, obliques & posture',
+        svg: 'farmer-walk',
+        safety: 'Se grandir au maximum et ne pas se pencher d’un côté ou vers l’avant.',
+        steps: [
+          '<strong>Installation :</strong> Saisis deux haltères (ou un seul pour un travail anti-inclinaison) en pliant les jambes dos plat.',
+          '<strong>Départ :</strong> Debout, poitrine ouverte, épaules basses et tirées en arrière, abdominaux gainés.',
+          '<strong>Phase active :</strong> Marche d’un pas régulier et contrôlé sur la distance prévue en gardant le tronc totalement vertical.',
+          '<strong>Fin d’exercice :</strong> Arrête-toi, fléchis les genoux dos droit pour reposer les haltères au sol.',
+          '<strong>Respiration :</strong> Respire de façon calme et continue pendant toute la marche.'
+        ],
+        criteria: ['Autograndissement (tête haute, regard horizontal)', 'Épaules alignées à la même hauteur (zéro inclinaison)', 'Abdominaux et fessiers serrés', 'Pas courts, stables et réguliers', 'Chargement et déchargement dos plat']
+      },
+      {
+        id: 'ab-4', zone: 'Abdomen · Gainage', bodyRegion: 'Tronc', equipment: 'Charges non guidées',
+        name: 'Rotation contrôlée avec disque léger',
+        subtitle: 'Obliques · Contrôle de rotation du tronc',
+        svg: 'pallof-press',
+        safety: 'Petite amplitude contrôlée avec bassin parfaitement stable (aucune torsion brutale).',
+        steps: [
+          '<strong>Installation :</strong> Debout pieds largeur d’épaules (ou assis buste incliné à 45°), tiens un disque léger devant la poitrine.',
+          '<strong>Départ :</strong> Bassin verrouillé, abdominaux contractés, coudes légèrement fléchis.',
+          '<strong>Phase active :</strong> Pivote lentement les épaules de 30° à 45° d’un côté en gardant les hanches immobiles face à l’avant.',
+          '<strong>Retour & Alternance :</strong> Reviens au centre avec contrôle puis effectue la même rotation de l’autre côté.',
+          '<strong>Respiration :</strong> Expire lors de la rotation, inspire au retour au centre.'
+        ],
+        criteria: ['Charge légère (disque 2,5 à 5 kg max)', 'Bassin et genoux totalement immobiles', 'Amplitude modérée et mouvement lent (zéro à-coup)', 'Dos neutre et gainé', 'Regard suivant le mouvement du disque']
+      },
+      {
+        id: 'ab-5', zone: 'Abdomen · Gainage', bodyRegion: 'Tronc', equipment: 'Poids de corps',
+        name: 'Planche sur avant-bras',
+        subtitle: 'Transverse & grand droit · Gainage ventral statique',
+        svg: 'plank',
+        safety: 'Respirer en continu et aligner le corps de la tête aux talons sans creuser le bas du dos.',
+        steps: [
+          '<strong>Installation :</strong> Sur un tapis, pose les avant-bras au sol, coudes exactement sous les épaules.',
+          '<strong>Départ :</strong> Appui sur les pointes de pieds, jambes tendues, décolle le bassin pour aligner tout le corps.',
+          '<strong>Phase active (maintien) :</strong> Serre fort les fessiers et rentre le nombril (rétroversion du bassin) en repoussant le sol avec les coudes.',
+          '<strong>Posture :</strong> Regard dirigé entre les mains pour garder la nuque dans l’axe de la colonne.',
+          '<strong>Respiration :</strong> Respire profondément et régulièrement sans jamais bloquer.'
+        ],
+        criteria: ['Coudes placés sous les épaules', 'Alignement tête-épaules-bassin-talons', 'Zéro cambrure lombaire (fessiers contractés)', 'Nuque neutre, regard au sol', 'Respiration fluide pendant toute la durée']
+      },
+      {
+        id: 'ab-6', zone: 'Abdomen · Gainage', bodyRegion: 'Tronc', equipment: 'Poids de corps',
+        name: 'Planche latérale',
+        subtitle: 'Obliques & moyen fessier · Gainage latéral',
+        svg: 'side-plank',
+        safety: 'Épaules et bassin parfaitement alignés de face (ne pas laisser les hanches tomber vers le sol).',
+        steps: [
+          '<strong>Installation :</strong> Allongé sur le côté sur un tapis, place le coude exactement sous l’épaule, avant-bras perpendiculaire au corps.',
+          '<strong>Départ :</strong> Pieds superposés (ou décalés pour plus de stabilité, ou genou inférieur au sol pour faciliter).',
+          '<strong>Phase active (maintien) :</strong> Décolle le bassin du sol pour former une ligne droite de la tête aux pieds.',
+          '<strong>Posture :</strong> Main libre sur la hanche, poitrine ouverte vers l’avant sans s’enrouler.',
+          '<strong>Respiration :</strong> Respire régulièrement et réalise le même temps des deux côtés.'
+        ],
+        criteria: ['Coude aligné verticalement sous l’épaule', 'Bassin haut aligné avec les épaules et les chevilles', 'Épaules et hanches orientées de face (pas de rotation)', 'Nuque dans le prolongement du buste', 'Durée équilibrée droite / gauche']
+      },
+      {
+        id: 'ab-7', zone: 'Abdomen · Gainage', bodyRegion: 'Tronc', equipment: 'Poids de corps',
+        name: 'Dead bug',
+        subtitle: 'Transverse & coordination · Gainage dos au sol',
+        svg: 'dead-bug',
+        safety: 'Garder le bas du dos plaqué contre le tapis en permanence (arrêter la descente de jambe avant que le dos ne creuse).',
+        steps: [
+          '<strong>Installation :</strong> Allongé sur le dos sur un tapis, bras tendus vers le plafond, hanches et genoux fléchis à 90° (chaise renversée).',
+          '<strong>Départ :</strong> Plaque fermement les lombaires au sol en engageant les abdominaux.',
+          '<strong>Phase active :</strong> Tends simultanément le bras droit derrière la tête et la jambe gauche à quelques centimètres du sol.',
+          '<strong>Retour & Alternance :</strong> Reviens en position initiale bras/jambes à 90°, puis alterne bras gauche et jambe droite.',
+          '<strong>Respiration :</strong> Expire lentement pendant l’allongement bras/jambe, inspire au retour.'
+        ],
+        criteria: ['Bas du dos collé au tapis du début à la fin', 'Mouvement croisé contrôlé (bras opposé / jambe opposée)', 'Amplitude de descente de jambe adaptée au maintien lombaire', 'Exécution lente et maîtrisée', 'Expiration complète lors de l’extension']
+      },
+      {
+        id: 'ab-8', zone: 'Abdomen · Gainage', bodyRegion: 'Tronc', equipment: 'Poids de corps',
+        name: 'Bird dog',
+        subtitle: 'Chaîne croisée & stabilisation lombaire',
+        svg: 'bird-dog',
+        safety: 'Éviter toute rotation du bassin ou cambrure du dos lors de l’allongement du bras et de la jambe.',
+        steps: [
+          '<strong>Installation :</strong> À quatre pattes sur un tapis, mains sous les épaules, genoux sous les hanches.',
+          '<strong>Départ :</strong> Dos plat, nuque longue (regard vers le tapis), abdominaux engagés.',
+          '<strong>Phase active :</strong> Allonge simultanément un bras devant toi et la jambe opposée derrière toi jusqu’à l’horizontale.',
+          '<strong>Stabilisation & Retour :</strong> Marque une pause d’une seconde en équilibre sans tourner les hanches, puis reviens au départ.',
+          '<strong>Respiration :</strong> Expire lors de l’extension bras/jambe, inspire au retour.'
+        ],
+        criteria: ['Bassin parallèle au sol (zéro rotation de hanche)', 'Jambe arrière levée à hauteur du bassin (pas plus haut)', 'Dos plat sans cambrure lombaire', 'Regard fixé au tapis', 'Mouvement lent avec temps d’arrêt en extension']
+      },
+      {
+        id: 'ab-9', zone: 'Abdomen · Gainage', bodyRegion: 'Tronc', equipment: 'Poids de corps',
+        name: 'Crunch au sol',
+        subtitle: 'Grand droit de l’abdomen · Enroulement court',
+        svg: 'crunch',
+        safety: 'Monter légèrement en décollant uniquement les omoplates, sans jamais tirer sur la nuque avec les mains.',
+        steps: [
+          '<strong>Installation :</strong> Allongé sur le dos sur un tapis, genoux fléchis, pieds à plat largeur bassin.',
+          '<strong>Départ :</strong> Bout des doigts posés légèrement sur les tempes (ou bras croisés sur la poitrine), coudes ouverts.',
+          '<strong>Phase active :</strong> Enroule le haut du buste en décollant uniquement les omoplates du tapis, regard vers le plafond.',
+          '<strong>Retour contrôlé :</strong> Redescends lentement les épaules au sol en conservant une légère tension abdominale.',
+          '<strong>Respiration :</strong> Expire en montant les épaules, inspire à la descente.'
+        ],
+        criteria: ['Aucune traction des mains sur la tête ou la nuque', 'Espace d’un poing conservé entre le menton et le sternum', 'Décollement limité aux omoplates (pas de relevé complet)', 'Bas du dos stable au contact du tapis', 'Exécution lente et expiratoire']
+      }
+    ];
+
+    /**
+     * ============================================================================
+     * 3. GESTION D'ÉTAT (FILTRES, PROGRAMME BLOC 3, LOCALSTORAGE)
+     * ============================================================================
+     */
+    const ZONES = [
+      { id: 'Toutes', label: 'Toutes (59)' },
+      { id: 'Épaules', label: 'Épaules (7)' },
+      { id: 'Bras · Biceps et Triceps', label: 'Bras (8)' },
+      { id: 'Dos', label: 'Dos (8)' },
+      { id: 'Torse · Pectoraux', label: 'Torse / Pecs (8)' },
+      { id: 'Cuisses et Mollets', label: 'Cuisses / Mollets (10)' },
+      { id: 'Fessiers', label: 'Fessiers (9)' },
+      { id: 'Abdomen · Gainage', label: 'Abdomen / Gainage (9)' }
+    ];
+
+    const EQUIPMENTS = [
+      { id: 'Tous', label: 'Toutes modalités' },
+      { id: 'Machines guidées / Poulies', label: '1 · Machines guidées / Poulies' },
+      { id: 'Charges non guidées', label: '2 · Charges non guidées' },
+      { id: 'Poids de corps', label: '3 · Poids de corps' }
+    ];
+
+    let appState = {
+      activeTab: 'bloc1',
+      activeHiitModule: 'A',
+      selectedZone: 'Toutes',
+      selectedEquipment: 'Tous',
+      searchQuery: ''
+    };
+
+    /**
+     * ============================================================================
+     * 4. NAVIGATION ENTRE ONGLETS (3 ONGLETS)
+     * ============================================================================
+     */
+    function switchTab(tabId) {
+      appState.activeTab = tabId;
+      document.querySelectorAll('.tab-view').forEach(el => el.classList.add('hidden'));
+      const target = document.getElementById(`view-${tabId}`);
+      if (target) target.classList.remove('hidden');
+
+      // Style boutons desktop
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const isCurrent = btn.dataset.tab === tabId;
+        btn.className = isCurrent
+          ? 'nav-btn px-3.5 py-1.5 rounded-lg text-xs font-extrabold transition flex items-center gap-1.5 bg-sky-500 text-white shadow'
+          : 'nav-btn px-3.5 py-1.5 rounded-lg text-xs font-bold transition flex items-center gap-1.5 text-slate-300 hover:text-white hover:bg-white/10';
+      });
+
+      // Style boutons mobile
+      document.querySelectorAll('.nav-btn-mobile').forEach(btn => {
+        const isCurrent = btn.dataset.tab === tabId;
+        btn.className = isCurrent
+          ? 'nav-btn-mobile flex flex-col items-center justify-center py-2 rounded-xl text-[11px] font-black transition bg-navy-900 text-white shadow-xs'
+          : 'nav-btn-mobile flex flex-col items-center justify-center py-2 rounded-xl text-[11px] font-bold transition text-slate-500 hover:text-navy-900';
+      });
+
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /**
+     * ============================================================================
+     * 5. RENDU DU BLOC 1 (GAINAGE PERFORMANCE)
+     * ============================================================================
+     */
+    function renderBloc1() {
+      const container = document.getElementById('bloc1-ateliers-list');
+      container.innerHTML = BLOC1_ATELIERS.map((at, idx) => `
+        <article class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="bg-slate-900 text-white px-4 py-2.5 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+              <span class="px-2 py-0.5 rounded bg-sky-500 text-white text-xs font-black">ATELIER ${at.num}</span>
+              <h3 class="font-black text-base">${at.name}</h3>
+            </div>
+            <button onclick="openCustomModal('bloc1', ${idx})" class="text-xs font-bold text-sky-300 hover:text-white underline">Agrandir</button>
+          </div>
+          <div class="p-4 grid grid-cols-1 md:grid-cols-12 gap-4 items-start">
+            <div class="md:col-span-4 space-y-2">
+              <div class="bg-slate-50 rounded-xl border border-slate-200 p-2 h-36 flex items-center justify-center">
+                ${getExerciseSVG(at.svg)}
+              </div>
+              <div class="grid grid-cols-3 gap-1 text-center">
+                ${at.levels.map((lvl, i) => `
+                  <div class="px-1.5 py-1.5 rounded-lg text-[10px] font-extrabold ${i === 0 ? 'bg-emerald-50 text-emerald-800 border border-emerald-200' : i === 1 ? 'bg-amber-50 text-amber-800 border border-amber-200' : 'bg-rose-50 text-rose-800 border border-rose-200'}">
+                    ${lvl}
+                  </div>
+                `).join('')}
+              </div>
+            </div>
+            <div class="md:col-span-8 space-y-3">
+              <div>
+                <h4 class="text-[11px] font-black uppercase tracking-wider text-navy-900 mb-1.5">Comment faire</h4>
+                <ol class="space-y-1 text-xs text-slate-700">
+                  ${at.steps.map((s, i) => `<li class="flex gap-2"><span class="font-black text-sky-600 shrink-0">${i + 1}.</span><span>${s}</span></li>`).join('')}
+                </ol>
+              </div>
+              <div class="pt-2 border-t border-slate-100">
+                <h4 class="text-[11px] font-black uppercase tracking-wider text-emerald-800 mb-1">Critères de réalisation</h4>
+                <div class="flex flex-wrap gap-1.5">
+                  ${at.criteria.map(c => `<span class="text-[11px] font-semibold bg-emerald-50 text-emerald-900 border border-emerald-200 px-2 py-0.5 rounded-lg">☑ ${c}</span>`).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    /**
+     * ============================================================================
+     * 6. RENDU DU BLOC 2 (HIIT · 5 MODULES)
+     * ============================================================================
+     */
+    function renderBloc2() {
+      const tabsContainer = document.getElementById('hiit-module-tabs');
+      tabsContainer.innerHTML = BLOC2_MODULES.map(mod => {
+        const active = appState.activeHiitModule === mod.id;
+        return `
+          <button onclick="selectHiitModule('${mod.id}')" class="p-2.5 rounded-xl border-2 text-left transition ${active ? 'bg-navy-900 border-navy-900 text-white shadow' : 'bg-slate-50 border-slate-200 text-navy-900 hover:border-sky-400'}">
+            <div class="text-xs font-black">Module ${mod.id}</div>
+            <div class="text-[11px] font-semibold truncate ${active ? 'text-sky-300' : 'text-slate-500'}">${mod.title.split('·')[1].trim()}</div>
+          </button>
+        `;
+      }).join('');
+
+      const mod = BLOC2_MODULES.find(m => m.id === appState.activeHiitModule) || BLOC2_MODULES[0];
+      const contentContainer = document.getElementById('hiit-module-content');
+
+      contentContainer.innerHTML = `
+        <div class="bg-sky-900 text-white px-4 py-3 rounded-2xl flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-sky-300">${mod.tag}</span>
+            <h3 class="text-lg font-black">${mod.title} (4 exercices enchaînés)</h3>
+          </div>
+          <button onclick="launchTimerPreset('bloc2', 40, 20)" class="px-3 py-1.5 rounded-xl bg-orange-500 hover:bg-orange-600 text-white text-xs font-extrabold shadow">
+            ▶ Chrono 40/20
+          </button>
+        </div>
+        ${mod.exercises.map((exKey, index) => {
+          const ex = BLOC2_EXERCISES[exKey];
+          return `
+            <article class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+              <div class="bg-slate-100 px-4 py-2.5 border-b border-slate-200 flex items-center justify-between">
+                <div class="flex items-center gap-2">
+                  <span class="w-6 h-6 rounded-lg bg-navy-900 text-white text-xs font-black flex items-center justify-center">${index + 1}</span>
+                  <div>
+                    <h4 class="font-black text-sm sm:text-base text-navy-900 leading-tight">${ex.name}</h4>
+                    <span class="text-[11px] font-semibold text-slate-500">${ex.subtitle}</span>
+                  </div>
+                </div>
+                <button onclick="openHiitModal('${exKey}')" class="text-xs font-extrabold text-sky-700 bg-sky-100 px-2.5 py-1 rounded-lg hover:bg-sky-200">Fiche</button>
+              </div>
+              <div class="p-4 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                <div class="md:col-span-4 bg-slate-50 rounded-xl border border-slate-200 p-2 h-32 flex items-center justify-center">
+                  ${getExerciseSVG(ex.svg)}
+                </div>
+                <div class="md:col-span-8 space-y-2.5">
+                  <ol class="space-y-1 text-xs text-slate-700">
+                    ${ex.steps.map((s, i) => `<li class="flex gap-2"><span class="font-black text-orange-500 shrink-0">${i + 1}.</span><span>${s}</span></li>`).join('')}
+                  </ol>
+                  <div class="flex flex-wrap gap-1.5 pt-1">
+                    ${ex.criteria.map(c => `<span class="text-[11px] font-semibold bg-slate-100 text-slate-800 px-2 py-0.5 rounded-md">✓ ${c}</span>`).join('')}
+                  </div>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('')}
+      `;
+    }
+
+    function selectHiitModule(modId) {
+      appState.activeHiitModule = modId;
+      renderBloc2();
+    }
+
+    /**
+     * ============================================================================
+     * 7. RENDU DU BLOC 3 · RÉPERTOIRE DES 59 EXERCICES & FILTRES
+     * ============================================================================
+     */
+    function renderFilters() {
+      const zonesEl = document.getElementById('filter-zones');
+      zonesEl.innerHTML = ZONES.map(z => {
+        const active = appState.selectedZone === z.id;
+        return `<button onclick="setZoneFilter('${z.id}')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${active ? 'bg-navy-900 text-white shadow-xs' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">${z.label}</button>`;
+      }).join('');
+
+      const eqEl = document.getElementById('filter-equipments');
+      eqEl.innerHTML = EQUIPMENTS.map(eq => {
+        const active = appState.selectedEquipment === eq.id;
+        return `<button onclick="setEquipmentFilter('${eq.id}')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${active ? 'bg-sky-600 text-white shadow-xs' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">${eq.label}</button>`;
+      }).join('');
+    }
+
+    function setZoneFilter(zoneId) {
+      appState.selectedZone = zoneId;
+      renderFilters();
+      renderExercisesGrid();
+    }
+
+    function setEquipmentFilter(eqId) {
+      appState.selectedEquipment = eqId;
+      renderFilters();
+      renderExercisesGrid();
+    }
+
+    function resetFilters() {
+      appState.selectedZone = 'Toutes';
+      appState.selectedEquipment = 'Tous';
+      appState.searchQuery = '';
+      document.getElementById('search-input').value = '';
+      renderFilters();
+      renderExercisesGrid();
+    }
+
+    function getEquipmentBadgeStyle(eq) {
+      if (eq === 'Machines guidées / Poulies') return 'bg-sky-100 text-sky-900 border-sky-200';
+      if (eq === 'Charges non guidées') return 'bg-orange-100 text-orange-900 border-orange-200';
+      return 'bg-emerald-100 text-emerald-900 border-emerald-200';
+    }
+
+    function renderExercisesGrid() {
+      const q = appState.searchQuery.trim().toLowerCase();
+      const filtered = EXERCISES_59.filter(ex => {
+        const matchZone = appState.selectedZone === 'Toutes' || ex.zone === appState.selectedZone;
+        const matchEq = appState.selectedEquipment === 'Tous' || ex.equipment === appState.selectedEquipment;
+        const matchQuery = !q ||
+          ex.name.toLowerCase().includes(q) ||
+          ex.zone.toLowerCase().includes(q) ||
+          ex.equipment.toLowerCase().includes(q) ||
+          ex.subtitle.toLowerCase().includes(q) ||
+          ex.safety.toLowerCase().includes(q);
+        return matchZone && matchEq && matchQuery;
+      });
+
+      document.getElementById('exercises-count').textContent = filtered.length;
+      const grid = document.getElementById('exercises-grid');
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-2xl p-8 text-center border border-slate-200">
+            <div class="text-2xl mb-2">🔍</div>
+            <p class="font-extrabold text-navy-900">Aucun exercice ne correspond à ces filtres.</p>
+            <button onclick="resetFilters()" class="mt-3 px-4 py-2 rounded-xl bg-sky-600 text-white text-xs font-bold">Afficher les 59 exercices</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(ex => {
+        const isAdded = appState.workoutItems.some(item => item.id === ex.id);
+        return `
+          <div class="bg-white rounded-2xl shadow-xs border border-slate-200 hover:border-sky-400 transition overflow-hidden flex flex-col justify-between">
+            <div onclick="openDirectoryModal('${ex.id}')" class="p-3.5 cursor-pointer flex gap-3.5 items-center">
+              <div class="w-24 h-20 rounded-xl bg-slate-50 border border-slate-200 p-1.5 shrink-0 flex items-center justify-center">
+                ${getExerciseSVG(ex.svg)}
+              </div>
+              <div class="min-w-0 flex-1 space-y-1">
+                <div class="flex flex-wrap gap-1">
+                  <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-md bg-navy-900 text-white">${ex.zone}</span>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-md border ${getEquipmentBadgeStyle(ex.equipment)}">${ex.equipment}</span>
+                </div>
+                <h3 class="font-black text-sm text-navy-900 leading-snug">${ex.name}</h3>
+                <p class="text-[11px] text-slate-600 line-clamp-2"><strong class="text-orange-600">Repère :</strong> ${ex.safety}</p>
+              </div>
+            </div>
+            <div class="px-3.5 py-2 bg-slate-50 border-t border-slate-100 flex items-center justify-between gap-2">
+              <button onclick="openDirectoryModal('${ex.id}')" class="text-xs font-extrabold text-sky-700 hover:text-sky-900 flex items-center gap-1">
+                <span>📖 Fiche technique (5 étapes)</span>
+              </button>
+              <button onclick="toggleExerciseInWorkout('${ex.id}')" class="px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${isAdded ? 'bg-emerald-600 text-white' : 'bg-navy-900 hover:bg-navy-800 text-white'}">
+                ${isAdded ? '✓ Ajouté' : '+ Séance'}
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /**
+     * ============================================================================
+     * 8. MODALES DÉTAILLÉES (BLOCS 1, 2 ET 3)
+     * ============================================================================
+     */
+    function openDirectoryModal(exId) {
+      const ex = EXERCISES_59.find(e => e.id === exId);
+      if (!ex) return;
+
+      const isAdded = appState.workoutItems.some(item => item.id === ex.id);
+      document.getElementById('modal-badges').innerHTML = `
+        <span class="text-[10px] font-black px-2 py-0.5 rounded bg-sky-500 text-white uppercase">${ex.zone}</span>
+        <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white/15 text-slate-100">${ex.equipment}</span>
+        <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-orange-500 text-white">${ex.bodyRegion}</span>
+      `;
+      document.getElementById('modal-title').textContent = ex.name;
+      document.getElementById('modal-subtitle').textContent = ex.subtitle;
+      document.getElementById('modal-svg-container').innerHTML = getExerciseSVG(ex.svg);
+      document.getElementById('modal-safety').textContent = ex.safety;
+      document.getElementById('modal-steps').innerHTML = ex.steps.map((s, i) => `
+        <li class="flex gap-2.5 items-start">
+          <span class="w-5 h-5 rounded-full bg-navy-900 text-white text-[11px] font-black flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+          <span>${s}</span>
+        </li>
+      `).join('');
+      document.getElementById('modal-criteria').innerHTML = ex.criteria.map(c => `
+        <li class="flex items-start gap-2">
+          <span class="text-emerald-600 font-black">☑</span>
+          <span>${c}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('modal-footer').innerHTML = `
+        <button onclick="toggleExerciseInWorkout('${ex.id}'); openDirectoryModal('${ex.id}');" class="flex-1 py-3 rounded-xl font-black text-xs sm:text-sm transition ${isAdded ? 'bg-emerald-600 text-white' : 'bg-orange-500 hover:bg-orange-600 text-white shadow'}">
+          ${isAdded ? '✓ Présent dans mon programme Bloc 3 (Retirer)' : '+ Ajouter à mon programme Bloc 3'}
+        </button>
+        <button onclick="closeExerciseModal()" class="px-4 py-3 rounded-xl bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold text-xs sm:text-sm">Fermer</button>
+      `;
+
+      document.getElementById('exercise-modal').classList.remove('hidden');
+    }
+
+    function openHiitModal(exKey) {
+      const ex = BLOC2_EXERCISES[exKey];
+      if (!ex) return;
+      document.getElementById('modal-badges').innerHTML = `<span class="text-[10px] font-black px-2 py-0.5 rounded bg-orange-500 text-white uppercase">BLOC 2 · HIIT</span>`;
+      document.getElementById('modal-title').textContent = ex.name;
+      document.getElementById('modal-subtitle').textContent = ex.subtitle;
+      document.getElementById('modal-svg-container').innerHTML = getExerciseSVG(ex.svg);
+      document.getElementById('modal-safety').textContent = ex.safety;
+      document.getElementById('modal-steps').innerHTML = ex.steps.map((s, i) => `
+        <li class="flex gap-2.5 items-start">
+          <span class="w-5 h-5 rounded-full bg-navy-900 text-white text-[11px] font-black flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+          <span>${s}</span>
+        </li>
+      `).join('');
+      document.getElementById('modal-criteria').innerHTML = ex.criteria.map(c => `
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-black">☑</span><span>${c}</span></li>
+      `).join('');
+      document.getElementById('modal-footer').innerHTML = `
+        <button onclick="closeExerciseModal()" class="w-full py-3 rounded-xl bg-navy-900 text-white font-extrabold text-sm">Fermer la fiche</button>
+      `;
+      document.getElementById('exercise-modal').classList.remove('hidden');
+    }
+
+    function openCustomModal(type, idx) {
+      const at = BLOC1_ATELIERS[idx];
+      if (!at) return;
+      document.getElementById('modal-badges').innerHTML = `<span class="text-[10px] font-black px-2 py-0.5 rounded bg-sky-500 text-white uppercase">BLOC 1 · ATELIER ${at.num}</span>`;
+      document.getElementById('modal-title').textContent = at.name;
+      document.getElementById('modal-subtitle').textContent = at.subtitle;
+      document.getElementById('modal-svg-container').innerHTML = getExerciseSVG(at.svg);
+      document.getElementById('modal-safety').textContent = at.safety;
+      document.getElementById('modal-steps').innerHTML = at.steps.map((s, i) => `
+        <li class="flex gap-2.5 items-start">
+          <span class="w-5 h-5 rounded-full bg-navy-900 text-white text-[11px] font-black flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+          <span>${s}</span>
+        </li>
+      `).join('');
+      document.getElementById('modal-criteria').innerHTML = at.criteria.map(c => `
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-black">☑</span><span>${c}</span></li>
+      `).join('');
+      document.getElementById('modal-footer').innerHTML = `
+        <button onclick="closeExerciseModal()" class="w-full py-3 rounded-xl bg-navy-900 text-white font-extrabold text-sm">Fermer la fiche</button>
+      `;
+      document.getElementById('exercise-modal').classList.remove('hidden');
+    }
+
+    function closeExerciseModal() {
+      document.getElementById('exercise-modal').classList.add('hidden');
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === 'exercise-modal') closeExerciseModal();
+    }
+
+    /**
+     * ============================================================================
+     * 6. RENDU DU BLOC 2 (HIIT · 5 MODULES + TOUS)
+     * ============================================================================
+     */
+    function renderBloc2() {
+      const tabsContainer = document.getElementById('hiit-module-tabs');
+      const allTabActive = appState.activeHiitModule === 'ALL';
+      const allBtnHtml = `
+        <button onclick="selectHiitModule('ALL')" class="p-2.5 rounded-xl border-2 text-left transition ${allTabActive ? 'bg-orange-500 border-orange-500 text-white shadow' : 'bg-slate-50 border-slate-200 text-navy-900 hover:border-orange-400'}">
+          <div class="text-xs font-black">Tous</div>
+          <div class="text-[11px] font-semibold truncate ${allTabActive ? 'text-orange-100' : 'text-slate-500'}">5 modules</div>
+        </button>
+      `;
+
+      tabsContainer.innerHTML = allBtnHtml + BLOC2_MODULES.map(mod => {
+        const active = appState.activeHiitModule === mod.id;
+        return `
+          <button onclick="selectHiitModule('${mod.id}')" class="p-2.5 rounded-xl border-2 text-left transition ${active ? 'bg-navy-900 border-navy-900 text-white shadow' : 'bg-slate-50 border-slate-200 text-navy-900 hover:border-sky-400'}">
+            <div class="text-xs font-black">Module ${mod.id}</div>
+            <div class="text-[11px] font-semibold truncate ${active ? 'text-sky-300' : 'text-slate-500'}">${mod.title.split('·')[1].trim()}</div>
+          </button>
+        `;
+      }).join('');
+
+      const modulesToRender = appState.activeHiitModule === 'ALL'
+        ? BLOC2_MODULES
+        : BLOC2_MODULES.filter(m => m.id === appState.activeHiitModule);
+
+      const contentContainer = document.getElementById('hiit-module-content');
+
+      contentContainer.innerHTML = modulesToRender.map(mod => `
+        <div class="space-y-3">
+          <div class="bg-sky-900 text-white px-4 py-3 rounded-2xl flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <span class="text-[11px] font-bold uppercase tracking-wider text-sky-300">${mod.tag}</span>
+              <h3 class="text-lg font-black">${mod.title} (4 exercices enchaînés)</h3>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-white/10 text-sky-200 text-xs font-extrabold">2 min récup. après le module</span>
+          </div>
+          ${mod.exercises.map((exKey, index) => {
+            const ex = BLOC2_EXERCISES[exKey];
+            return `
+              <article onclick="openHiitModal('${exKey}')" class="bg-white rounded-2xl shadow-sm border border-slate-200 hover:border-sky-400 transition overflow-hidden cursor-pointer">
+                <div class="bg-slate-100 px-4 py-2.5 border-b border-slate-200 flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-lg bg-navy-900 text-white text-xs font-black flex items-center justify-center">${index + 1}</span>
+                    <div>
+                      <h4 class="font-black text-sm sm:text-base text-navy-900 leading-tight">${ex.name}</h4>
+                      <span class="text-[11px] font-semibold text-slate-500">${ex.subtitle}</span>
+                    </div>
+                  </div>
+                  <span class="text-xs font-extrabold text-sky-700 bg-sky-100 px-2.5 py-1 rounded-lg">Fiche</span>
+                </div>
+                <div class="p-4 grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
+                  <div class="md:col-span-4 bg-slate-50 rounded-xl border border-slate-200 p-2 h-32 flex items-center justify-center">
+                    ${getExerciseSVG(ex.svg)}
+                  </div>
+                  <div class="md:col-span-8 space-y-2.5">
+                    <ol class="space-y-1 text-xs text-slate-700">
+                      ${ex.steps.map((s, i) => `<li class="flex gap-2"><span class="font-black text-orange-500 shrink-0">${i + 1}.</span><span>${s}</span></li>`).join('')}
+                    </ol>
+                    <div class="flex flex-wrap gap-1.5 pt-1">
+                      ${ex.criteria.map(c => `<span class="text-[11px] font-semibold bg-slate-100 text-slate-800 px-2 py-0.5 rounded-md">✓ ${c}</span>`).join('')}
+                    </div>
+                  </div>
+                </div>
+              </article>
+            `;
+          }).join('')}
+        </div>
+      `).join('');
+    }
+
+    function selectHiitModule(modId) {
+      appState.activeHiitModule = modId;
+      renderBloc2();
+    }
+
+    /**
+     * ============================================================================
+     * 7. RENDU DU BLOC 3 · RÉPERTOIRE DES 59 EXERCICES & FILTRES
+     * ============================================================================
+     */
+    function renderFilters() {
+      const zonesEl = document.getElementById('filter-zones');
+      zonesEl.innerHTML = ZONES.map(z => {
+        const active = appState.selectedZone === z.id;
+        return `<button onclick="setZoneFilter('${z.id}')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${active ? 'bg-navy-900 text-white shadow-xs' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">${z.label}</button>`;
+      }).join('');
+
+      const eqEl = document.getElementById('filter-equipments');
+      eqEl.innerHTML = EQUIPMENTS.map(eq => {
+        const active = appState.selectedEquipment === eq.id;
+        return `<button onclick="setEquipmentFilter('${eq.id}')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-extrabold transition ${active ? 'bg-sky-600 text-white shadow-xs' : 'bg-slate-100 text-slate-700 hover:bg-slate-200'}">${eq.label}</button>`;
+      }).join('');
+    }
+
+    function setZoneFilter(zoneId) {
+      appState.selectedZone = zoneId;
+      renderFilters();
+      renderExercisesGrid();
+    }
+
+    function setEquipmentFilter(eqId) {
+      appState.selectedEquipment = eqId;
+      renderFilters();
+      renderExercisesGrid();
+    }
+
+    function resetFilters() {
+      appState.selectedZone = 'Toutes';
+      appState.selectedEquipment = 'Tous';
+      appState.searchQuery = '';
+      document.getElementById('search-input').value = '';
+      renderFilters();
+      renderExercisesGrid();
+    }
+
+    function getEquipmentBadgeStyle(eq) {
+      if (eq === 'Machines guidées / Poulies') return 'bg-sky-100 text-sky-900 border-sky-200';
+      if (eq === 'Charges non guidées') return 'bg-orange-100 text-orange-900 border-orange-200';
+      return 'bg-emerald-100 text-emerald-900 border-emerald-200';
+    }
+
+    function renderExercisesGrid() {
+      const q = appState.searchQuery.trim().toLowerCase();
+      const filtered = EXERCISES_59.filter(ex => {
+        const matchZone = appState.selectedZone === 'Toutes' || ex.zone === appState.selectedZone;
+        const matchEq = appState.selectedEquipment === 'Tous' || ex.equipment === appState.selectedEquipment;
+        const matchQuery = !q ||
+          ex.name.toLowerCase().includes(q) ||
+          ex.zone.toLowerCase().includes(q) ||
+          ex.equipment.toLowerCase().includes(q) ||
+          ex.subtitle.toLowerCase().includes(q) ||
+          ex.safety.toLowerCase().includes(q);
+        return matchZone && matchEq && matchQuery;
+      });
+
+      document.getElementById('exercises-count').textContent = filtered.length;
+      const grid = document.getElementById('exercises-grid');
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white rounded-2xl p-8 text-center border border-slate-200">
+            <div class="text-2xl mb-2">🔍</div>
+            <p class="font-extrabold text-navy-900">Aucun exercice ne correspond à ces filtres.</p>
+            <button onclick="resetFilters()" class="mt-3 px-4 py-2 rounded-xl bg-sky-600 text-white text-xs font-bold">Afficher les 59 exercices</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(ex => {
+        return `
+          <div onclick="openDirectoryModal('${ex.id}')" class="bg-white rounded-2xl shadow-xs border border-slate-200 hover:border-sky-400 active:scale-[0.99] transition overflow-hidden flex flex-col justify-between cursor-pointer">
+            <div class="p-3.5 flex gap-3.5 items-center">
+              <div class="w-24 h-20 rounded-xl bg-slate-50 border border-slate-200 p-1.5 shrink-0 flex items-center justify-center">
+                ${getExerciseSVG(ex.svg)}
+              </div>
+              <div class="min-w-0 flex-1 space-y-1">
+                <div class="flex flex-wrap gap-1">
+                  <span class="text-[10px] font-extrabold px-2 py-0.5 rounded-md bg-navy-900 text-white">${ex.zone}</span>
+                  <span class="text-[10px] font-bold px-2 py-0.5 rounded-md border ${getEquipmentBadgeStyle(ex.equipment)}">${ex.equipment}</span>
+                </div>
+                <h3 class="font-black text-sm text-navy-900 leading-snug">${ex.name}</h3>
+                <p class="text-[11px] text-slate-600 line-clamp-2"><strong class="text-orange-600">Repère :</strong> ${ex.safety}</p>
+              </div>
+            </div>
+            <div class="px-3.5 py-2 bg-slate-50 border-t border-slate-100 flex items-center justify-between gap-2">
+              <span class="text-xs font-extrabold text-sky-700 flex items-center gap-1">
+                📖 Ouvrir la fiche technique (5 étapes & critères)
+              </span>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-slate-200 text-slate-700">${ex.bodyRegion}</span>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    /**
+     * ============================================================================
+     * 8. MODALES DÉTAILLÉES (BLOCS 1, 2 ET 3)
+     * ============================================================================
+     */
+    function openDirectoryModal(exId) {
+      const ex = EXERCISES_59.find(e => e.id === exId);
+      if (!ex) return;
+
+      document.getElementById('modal-badges').innerHTML = `
+        <span class="text-[10px] font-black px-2 py-0.5 rounded bg-sky-500 text-white uppercase">${ex.zone}</span>
+        <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white/15 text-slate-100">${ex.equipment}</span>
+        <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-orange-500 text-white">${ex.bodyRegion}</span>
+      `;
+      document.getElementById('modal-title').textContent = ex.name;
+      document.getElementById('modal-subtitle').textContent = ex.subtitle;
+      document.getElementById('modal-svg-container').innerHTML = getExerciseSVG(ex.svg);
+      document.getElementById('modal-safety').textContent = ex.safety;
+      document.getElementById('modal-steps').innerHTML = ex.steps.map((s, i) => `
+        <li class="flex gap-2.5 items-start">
+          <span class="w-5 h-5 rounded-full bg-navy-900 text-white text-[11px] font-black flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+          <span>${s}</span>
+        </li>
+      `).join('');
+      document.getElementById('modal-criteria').innerHTML = ex.criteria.map(c => `
+        <li class="flex items-start gap-2">
+          <span class="text-emerald-600 font-black">☑</span>
+          <span>${c}</span>
+        </li>
+      `).join('');
+
+      document.getElementById('modal-footer').innerHTML = `
+        <button onclick="closeExerciseModal()" class="w-full py-3 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-extrabold text-sm transition">Fermer la fiche technique</button>
+      `;
+
+      document.getElementById('exercise-modal').classList.remove('hidden');
+    }
+
+    function openHiitModal(exKey) {
+      const ex = BLOC2_EXERCISES[exKey];
+      if (!ex) return;
+      document.getElementById('modal-badges').innerHTML = `<span class="text-[10px] font-black px-2 py-0.5 rounded bg-orange-500 text-white uppercase">BLOC 2 · HIIT</span>`;
+      document.getElementById('modal-title').textContent = ex.name;
+      document.getElementById('modal-subtitle').textContent = ex.subtitle;
+      document.getElementById('modal-svg-container').innerHTML = getExerciseSVG(ex.svg);
+      document.getElementById('modal-safety').textContent = ex.safety;
+      document.getElementById('modal-steps').innerHTML = ex.steps.map((s, i) => `
+        <li class="flex gap-2.5 items-start">
+          <span class="w-5 h-5 rounded-full bg-navy-900 text-white text-[11px] font-black flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+          <span>${s}</span>
+        </li>
+      `).join('');
+      document.getElementById('modal-criteria').innerHTML = ex.criteria.map(c => `
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-black">☑</span><span>${c}</span></li>
+      `).join('');
+      document.getElementById('modal-footer').innerHTML = `
+        <button onclick="closeExerciseModal()" class="w-full py-3 rounded-xl bg-navy-900 text-white font-extrabold text-sm">Fermer la fiche</button>
+      `;
+      document.getElementById('exercise-modal').classList.remove('hidden');
+    }
+
+    function openCustomModal(type, idx) {
+      const at = BLOC1_ATELIERS[idx];
+      if (!at) return;
+      document.getElementById('modal-badges').innerHTML = `<span class="text-[10px] font-black px-2 py-0.5 rounded bg-sky-500 text-white uppercase">BLOC 1 · ATELIER ${at.num}</span>`;
+      document.getElementById('modal-title').textContent = at.name;
+      document.getElementById('modal-subtitle').textContent = at.subtitle;
+      document.getElementById('modal-svg-container').innerHTML = getExerciseSVG(at.svg);
+      document.getElementById('modal-safety').textContent = at.safety;
+      document.getElementById('modal-steps').innerHTML = at.steps.map((s, i) => `
+        <li class="flex gap-2.5 items-start">
+          <span class="w-5 h-5 rounded-full bg-navy-900 text-white text-[11px] font-black flex items-center justify-center shrink-0 mt-0.5">${i + 1}</span>
+          <span>${s}</span>
+        </li>
+      `).join('');
+      document.getElementById('modal-criteria').innerHTML = at.criteria.map(c => `
+        <li class="flex items-start gap-2"><span class="text-emerald-600 font-black">☑</span><span>${c}</span></li>
+      `).join('');
+      document.getElementById('modal-footer').innerHTML = `
+        <button onclick="closeExerciseModal()" class="w-full py-3 rounded-xl bg-navy-900 text-white font-extrabold text-sm">Fermer la fiche</button>
+      `;
+      document.getElementById('exercise-modal').classList.remove('hidden');
+    }
+
+    function closeExerciseModal() {
+      document.getElementById('exercise-modal').classList.add('hidden');
+    }
+
+    function closeModalOnBackdrop(e) {
+      if (e.target.id === 'exercise-modal') closeExerciseModal();
+    }
+
+    /**
+     * ============================================================================
+     * 9. INITIALISATION AU CHARGEMENT
+     * ============================================================================
+     */
+    window.addEventListener('DOMContentLoaded', () => {
+      // Écouteurs de navigation (3 onglets)
+      document.querySelectorAll('.nav-btn, .nav-btn-mobile').forEach(btn => {
+        btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+      });
+
+      // Recherche instantanée
+      document.getElementById('search-input').addEventListener('input', (e) => {
+        appState.searchQuery = e.target.value;
+        renderExercisesGrid();
+      });
+
+      renderBloc1();
+      renderBloc2();
+      renderFilters();
+      renderExercisesGrid();
+      switchTab('bloc1');
+    });
+  </script>
+</body>
+</html>
